@@ -11,7 +11,8 @@
       "accent": "#1db954",
       "icon": "icon.png",
       "cover": "cover.jpg",
-      "screenshots": []
+      "screenshots": [],
+      "singleInstanceSince": "1.0.1"
     },
     {
       "id": "gachaverse",
@@ -23,7 +24,8 @@
       "accent": "#8b5cf6",
       "icon": "icon.png",
       "cover": "cover.jpg",
-      "screenshots": []
+      "screenshots": [],
+      "singleInstanceSince": "2.1.2"
     },
     {
       "id": "twitch-drops",
@@ -35,7 +37,8 @@
       "accent": "#9146ff",
       "icon": "icon.png",
       "cover": "cover.jpg",
-      "screenshots": []
+      "screenshots": [],
+      "singleInstanceSince": "0.1.8"
     },
     {
       "id": "mirror",
@@ -47,7 +50,8 @@
       "accent": "#38bdf8",
       "icon": "icon.png",
       "cover": "cover.jpg",
-      "screenshots": []
+      "screenshots": [],
+      "singleInstanceSince": "0.1.2"
     }
   ]
 }
