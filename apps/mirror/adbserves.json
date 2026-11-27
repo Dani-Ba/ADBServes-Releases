@@ -1,10 +1,10 @@
 {
   "id": "mirror",
-  "version": "0.1.1",
-  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/mirror-v0.1.1/mirror-0.1.1-win-x64.zip",
-  "size": 160001331,
-  "sha256": "2116e2db830d597699e97fea0cf04ebc90df8bb1336517791e1883b165f9e495",
+  "version": "0.1.2",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/mirror-v0.1.2/mirror-0.1.2-win-x64.zip",
+  "size": 479500572,
+  "sha256": "27064f5b25578dbda6ab8221eae825150584921ceba30ac238247ebaa9f97d86",
   "exe": "Dani-Ba Mirror.exe",
-  "publishedAt": "2026-11-27T17:53:24.400Z",
-  "notes": "Primera versión distribuida por ADBServes: las actualizaciones las gestiona el launcher."
+  "publishedAt": "2026-11-27T23:21:03.148Z",
+  "notes": "Abrirla otra vez la trae al frente también desde la bandeja, y el launcher puede detenerla."
 }
