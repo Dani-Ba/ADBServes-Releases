@@ -1,9 +1,10 @@
 {
   "id": "twitch-drops",
-  "version": "0.1.7",
-  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/twitch-drops-v0.1.7/twitch-drops-0.1.7-win-x64.zip",
-  "size": 109973891,
-  "sha256": "c8b716162fe05abac4cefc6a796ef71cde1cb90e214d258c5fe6e30c7a346f68",
+  "version": "0.1.8",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/twitch-drops-v0.1.8/twitch-drops-0.1.8-win-x64.zip",
+  "size": 109974120,
+  "sha256": "b5b61958248da9ccfa8d62dc589343c8f7405200ee7a8b5b858b0d6354a7f66f",
   "exe": "Twitch Drops Manager.exe",
-  "publishedAt": "2026-11-27T22:42:42.689Z"
+  "publishedAt": "2026-11-27T23:19:56.699Z",
+  "notes": "Una sola instancia: abrirla otra vez trae al frente la ventana abierta, y el launcher puede detenerla."
 }
