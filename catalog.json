@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "apps": [
+    {
+      "id": "sonarify",
+      "name": "Sonarify",
+      "exe": "Sonarify.exe",
+      "productName": "Sonarify",
+      "tagline": "Tu música, tus reglas.",
+      "description": "Reproductor y biblioteca musical: etiquetas, efectos, modo DJ, karaoke y vídeo.",
+      "accent": "#1db954"
+    },
+    {
+      "id": "gachaverse",
+      "name": "Dani-Ba Gachaverse",
+      "exe": "Dani-Ba Gachaverse.exe",
+      "productName": "Dani-Ba Gachaverse",
+      "tagline": "Todas tus tiradas en un solo lugar.",
+      "description": "Simulador de gacha con banners, colección y recompensas.",
+      "accent": "#8b5cf6"
+    },
+    {
+      "id": "twitch-drops",
+      "name": "Twitch Drops Manager",
+      "exe": "Twitch Drops Manager.exe",
+      "productName": "Twitch Drops Manager",
+      "tagline": "Consigue tus drops sin estar delante.",
+      "description": "Busca campañas de drops y las consigue en cola mientras haces otra cosa.",
+      "accent": "#9146ff"
+    },
+    {
+      "id": "mirror",
+      "name": "Dani-Ba Mirror",
+      "exe": "Dani-Ba Mirror.exe",
+      "productName": "Dani-Ba Mirror",
+      "tagline": "Tu móvil Android, en el PC.",
+      "description": "Panel de control de scrcpy: ver, manejar y grabar el móvil desde el escritorio.",
+      "accent": "#38bdf8"
+    }
+  ]
+}
