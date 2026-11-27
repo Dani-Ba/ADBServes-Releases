@@ -8,7 +8,10 @@
       "productName": "Sonarify",
       "tagline": "Tu música, tus reglas.",
       "description": "Reproductor y biblioteca musical: etiquetas, efectos, modo DJ, karaoke y vídeo.",
-      "accent": "#1db954"
+      "accent": "#1db954",
+      "icon": "icon.png",
+      "cover": "cover.jpg",
+      "screenshots": []
     },
     {
       "id": "gachaverse",
@@ -17,7 +20,10 @@
       "productName": "Dani-Ba Gachaverse",
       "tagline": "Todas tus tiradas en un solo lugar.",
       "description": "Simulador de gacha con banners, colección y recompensas.",
-      "accent": "#8b5cf6"
+      "accent": "#8b5cf6",
+      "icon": "icon.png",
+      "cover": "cover.jpg",
+      "screenshots": []
     },
     {
       "id": "twitch-drops",
@@ -26,7 +32,10 @@
       "productName": "Twitch Drops Manager",
       "tagline": "Consigue tus drops sin estar delante.",
       "description": "Busca campañas de drops y las consigue en cola mientras haces otra cosa.",
-      "accent": "#9146ff"
+      "accent": "#9146ff",
+      "icon": "icon.png",
+      "cover": "cover.jpg",
+      "screenshots": []
     },
     {
       "id": "mirror",
@@ -35,7 +44,10 @@
       "productName": "Dani-Ba Mirror",
       "tagline": "Tu móvil Android, en el PC.",
       "description": "Panel de control de scrcpy: ver, manejar y grabar el móvil desde el escritorio.",
-      "accent": "#38bdf8"
+      "accent": "#38bdf8",
+      "icon": "icon.png",
+      "cover": "cover.jpg",
+      "screenshots": []
     }
   ]
 }
