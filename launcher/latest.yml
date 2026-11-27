@@ -1,8 +1,8 @@
-version: 0.2.0
+version: 0.2.1
 files:
-  - url: https://github.com/Dani-Ba/ADBServes-Releases/releases/download/launcher-v0.2.0/ADBServes-Setup-0.2.0.exe
-    sha512: A+bcw5NIehs2kXsBjzz4jB6w27m68ljqkFwzVe0Ak0zRS3+diVea4qf0JNasYG5Y5FaPwoFdOf9BeoiiD7ynvw==
-    size: 121718771
-path: https://github.com/Dani-Ba/ADBServes-Releases/releases/download/launcher-v0.2.0/ADBServes-Setup-0.2.0.exe
-sha512: A+bcw5NIehs2kXsBjzz4jB6w27m68ljqkFwzVe0Ak0zRS3+diVea4qf0JNasYG5Y5FaPwoFdOf9BeoiiD7ynvw==
-releaseDate: '2026-11-27T22:26:45.216Z'
+  - url: https://github.com/Dani-Ba/ADBServes-Releases/releases/download/launcher-v0.2.1/ADBServes-Setup-0.2.1.exe
+    sha512: RGWSlDpCyAuMm6jwF+TtYi3LMly+JaWZmzhDN9u53BaVmlTZ5w+D412WQGC1QR/q7X3dFPInHOmMfUvQbDtk4A==
+    size: 1441432830
+path: https://github.com/Dani-Ba/ADBServes-Releases/releases/download/launcher-v0.2.1/ADBServes-Setup-0.2.1.exe
+sha512: RGWSlDpCyAuMm6jwF+TtYi3LMly+JaWZmzhDN9u53BaVmlTZ5w+D412WQGC1QR/q7X3dFPInHOmMfUvQbDtk4A==
+releaseDate: '2026-11-27T23:23:28.664Z'
