@@ -1,10 +1,10 @@
 {
   "id": "gachaverse",
-  "version": "2.1.1",
-  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/gachaverse-v2.1.1/gachaverse-2.1.1-win-x64.zip",
-  "size": 501274655,
-  "sha256": "d45c99b7a42964fbf67651fa3cc66128b9f957f874a6f877c112fe860251d78e",
+  "version": "2.1.2",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/gachaverse-v2.1.2/gachaverse-2.1.2-win-x64.zip",
+  "size": 501275176,
+  "sha256": "a7151b1a63e837d06dccef8a22112f04f85bcd13b812c2902fc4befddb3674a4",
   "exe": "Dani-Ba Gachaverse.exe",
-  "publishedAt": "2026-11-27T22:02:42.690Z",
-  "notes": "Primera versión distribuida por ADBServes: las actualizaciones las gestiona el launcher."
+  "publishedAt": "2026-11-27T23:19:29.226Z",
+  "notes": "Una sola instancia: abrirla otra vez trae al frente la ventana abierta. Los datos y las imágenes se descargan directamente del repositorio (ya no dependen de GitHub Pages)."
 }
