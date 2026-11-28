@@ -1,0 +1,10 @@
+{
+  "id": "dokkan-suite",
+  "version": "0.1.0",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/dokkan-suite-v0.1.0/dokkan-suite-0.1.0-win-x64.zip",
+  "size": 158172343,
+  "sha256": "2163c948f78216ffcff241dc9d6bdfe7e84e02594558244dc2e3dd33037bdc42",
+  "exe": "Dokkan Suite.exe",
+  "publishedAt": "2026-11-28T01:53:59.105Z",
+  "notes": "Primera versión en ADBServes: la Dex (personajes, fichas, equipos y caja) y la Ruleta en una sola app."
+}
