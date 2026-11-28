@@ -1,10 +1,10 @@
 {
   "id": "old-sticky-notes",
-  "version": "1.1.0",
-  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/old-sticky-notes-v1.1.0/old-sticky-notes-1.1.0-win-x64.zip",
-  "size": 165641904,
-  "sha256": "3c9dcca0bef457e8e6a1bf499555d1354322af673c2f021935de20eb47a5d87a",
+  "version": "1.1.1",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/old-sticky-notes-v1.1.1/old-sticky-notes-1.1.1-win-x64.zip",
+  "size": 165642206,
+  "sha256": "9fc6757b10f41c7ccb129f4cf73d464612a174d2e52039f106dd4980c60cfa84",
   "exe": "Old Sticky Notes.exe",
-  "publishedAt": "2026-11-28T14:27:47.324Z",
-  "notes": "Barra superior estándar de ADBServes: mismos minimizar, maximizar y cerrar que el resto de apps, con la pizarra actual junto al nombre. Todo lo de la barra (pizarras, deshacer, búsqueda, ajustes, fijar, pantalla completa) sigue en su sitio."
+  "publishedAt": "2026-11-28T15:38:20.243Z",
+  "notes": "Barra superior estÃ¡ndar v1.1.1: se detecta bien la salida de pantalla completa."
 }
