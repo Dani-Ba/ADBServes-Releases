@@ -65,6 +65,39 @@
       "cover": "cover.jpg",
       "screenshots": [],
       "singleInstanceSince": "1.0.0"
+    },
+    {
+      "id": "yokai-dex",
+      "name": "Yo-kai Dex",
+      "exe": "Yo-kai Dex.exe",
+      "productName": "Yo-kai Dex",
+      "tagline": "Todos los Yo-kai, de los tres juegos.",
+      "description": "Dex de Yo-kai Watch 1, 2 y 3: estadísticas, ataques, evoluciones, fusiones y dónde encontrar a cada Yo-kai, con tu Medallium.",
+      "accent": "#f0466f",
+      "icon": "icon.png",
+      "cover": "cover.jpg",
+      "screenshots": [],
+      "singleInstanceSince": "0.1.0",
+      "persist": [
+        "datos",
+        "cache"
+      ]
+    },
+    {
+      "id": "dokkan-suite",
+      "name": "Dokkan Suite",
+      "exe": "Dokkan Suite.exe",
+      "productName": "Dokkan Suite",
+      "tagline": "Tu caja, tus equipos y la ruleta.",
+      "description": "La Dex de Dokkan Battle (personajes, fichas y caja), el optimizador de equipos y la Ruleta en una sola app. Lee tu caja del juego por ADB o con capturas.",
+      "accent": "#f97316",
+      "icon": "icon.png",
+      "cover": "cover.jpg",
+      "screenshots": [],
+      "persist": [
+        "datos",
+        "cache"
+      ]
     }
   ]
 }
