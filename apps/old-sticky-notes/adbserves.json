@@ -1,10 +1,10 @@
 {
   "id": "old-sticky-notes",
-  "version": "1.0.0",
-  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/old-sticky-notes-v1.0.0/old-sticky-notes-1.0.0-win-x64.zip",
-  "size": 165641733,
-  "sha256": "bf4d193641be6647c9008d7c532e3cff73877eebebd13790f4b0696872da6d0e",
+  "version": "1.0.2",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/old-sticky-notes-v1.0.2/old-sticky-notes-1.0.2-win-x64.zip",
+  "size": 165630030,
+  "sha256": "2553089440aa5f551b80b0829fc8b6865e234a66d4c33d84a88158cedd4fe07a",
   "exe": "Old Sticky Notes.exe",
-  "publishedAt": "2026-11-28T01:08:17.745Z",
-  "notes": "Primera versión en ADBServes: pizarra infinita, editor nuevo, varias pizarras, fondos a medida y notas sueltas en el escritorio."
+  "publishedAt": "2026-11-28T02:22:56.762Z",
+  "notes": "El título de la nota ya no se encoge al redimensionarla. Arregladas las tildes de los estilos de nota y las notas huérfanas."
 }
