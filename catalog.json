@@ -52,6 +52,19 @@
       "cover": "cover.jpg",
       "screenshots": [],
       "singleInstanceSince": "0.1.2"
+    },
+    {
+      "id": "old-sticky-notes",
+      "name": "Old Sticky Notes",
+      "exe": "Old Sticky Notes.exe",
+      "productName": "Old Sticky Notes",
+      "tagline": "Tus notas, en una pizarra infinita.",
+      "description": "Notas adhesivas con editor completo, varias pizarras, fondos a medida y notas sueltas en el escritorio.",
+      "accent": "#f5a700",
+      "icon": "icon.png",
+      "cover": "cover.jpg",
+      "screenshots": [],
+      "singleInstanceSince": "1.0.0"
     }
   ]
 }
