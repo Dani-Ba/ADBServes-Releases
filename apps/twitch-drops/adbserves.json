@@ -1,10 +1,10 @@
 {
   "id": "twitch-drops",
-  "version": "0.2.0",
-  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/twitch-drops-v0.2.0/twitch-drops-0.2.0-win-x64.zip",
-  "size": 112625654,
-  "sha256": "9068f98b83c4dbb22f93dd2701e603c9f1da1523d8b873066fe3b2a6b82405ef",
+  "version": "0.2.1",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/twitch-drops-v0.2.1/twitch-drops-0.2.1-win-x64.zip",
+  "size": 112626146,
+  "sha256": "d223f9037fc9fd106458beeb493a8a90bbf8eae4cc1990c3d483cbbf7f375214",
   "exe": "Twitch Drops Manager.exe",
-  "publishedAt": "2026-11-28T14:24:47.430Z",
-  "notes": "Barra superior estándar de ADBServes: por fin con minimizar, maximizar y cerrar (también en el inicio de sesión y en las ventanas del stream, del login y de reclamar drops). Interfaz rediseñada: búsqueda, tarjetas, cola, barra del stream y menú de apariencia."
+  "publishedAt": "2026-11-28T15:37:23.907Z",
+  "notes": "Barra superior estÃ¡ndar v1.1.1: se detecta bien la salida de pantalla completa."
 }
