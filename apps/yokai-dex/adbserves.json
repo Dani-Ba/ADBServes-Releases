@@ -1,10 +1,10 @@
 {
   "id": "yokai-dex",
-  "version": "0.1.0",
-  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/yokai-dex-v0.1.0/yokai-dex-0.1.0-win-x64.zip",
-  "size": 159557082,
-  "sha256": "0a21e25c5623c83c9d9cbf04a33791d6c63d915f7bc588d96729172c7b28b630",
+  "version": "0.1.1",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/yokai-dex-v0.1.1/yokai-dex-0.1.1-win-x64.zip",
+  "size": 159564461,
+  "sha256": "1f0d05d0a889da77801b83618c44285085ceeb73fe42070ce7d4d34046899ab9",
   "exe": "Yo-kai Dex.exe",
-  "publishedAt": "2026-11-28T01:53:35.552Z",
-  "notes": "Primera versión: dex de Yo-kai Watch 1, 2 y 3 con estadísticas, ataques, evoluciones, fusiones y dónde encontrarlos, y tu Medallium."
+  "publishedAt": "2026-11-28T13:44:08.537Z",
+  "notes": "Barra superior estándar de ADBServes: sin el marco de Windows, con minimizar, maximizar y cerrar propios; la cabecera queda fija debajo y la página hace scroll por debajo de la barra."
 }
