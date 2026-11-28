@@ -1,10 +1,10 @@
 {
   "id": "mirror",
-  "version": "0.1.2",
-  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/mirror-v0.1.2/mirror-0.1.2-win-x64.zip",
-  "size": 479500572,
-  "sha256": "27064f5b25578dbda6ab8221eae825150584921ceba30ac238247ebaa9f97d86",
+  "version": "0.2.0",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/mirror-v0.2.0/mirror-0.2.0-win-x64.zip",
+  "size": 160009962,
+  "sha256": "9d68fcea61d164e4a98a3d233f3a6ee6caeeaa7c07171c935279738e135d8ae2",
   "exe": "Dani-Ba Mirror.exe",
-  "publishedAt": "2026-11-27T23:21:03.148Z",
-  "notes": "Abrirla otra vez la trae al frente también desde la bandeja, y el launcher puede detenerla."
+  "publishedAt": "2026-11-28T14:35:49.492Z",
+  "notes": "Barra superior estándar de ADBServes: mismos minimizar, maximizar y cerrar que el resto de apps. Fijar y pantalla completa siguen junto a los botones, y cerrar a la bandeja funciona igual."
 }
