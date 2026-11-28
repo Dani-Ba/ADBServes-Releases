@@ -1,10 +1,10 @@
 {
   "id": "old-sticky-notes",
-  "version": "1.0.2",
-  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/old-sticky-notes-v1.0.2/old-sticky-notes-1.0.2-win-x64.zip",
-  "size": 165630030,
-  "sha256": "2553089440aa5f551b80b0829fc8b6865e234a66d4c33d84a88158cedd4fe07a",
+  "version": "1.1.0",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/old-sticky-notes-v1.1.0/old-sticky-notes-1.1.0-win-x64.zip",
+  "size": 165641904,
+  "sha256": "3c9dcca0bef457e8e6a1bf499555d1354322af673c2f021935de20eb47a5d87a",
   "exe": "Old Sticky Notes.exe",
-  "publishedAt": "2026-11-28T02:22:56.762Z",
-  "notes": "El título de la nota ya no se encoge al redimensionarla. Arregladas las tildes de los estilos de nota y las notas huérfanas."
+  "publishedAt": "2026-11-28T14:27:47.324Z",
+  "notes": "Barra superior estándar de ADBServes: mismos minimizar, maximizar y cerrar que el resto de apps, con la pizarra actual junto al nombre. Todo lo de la barra (pizarras, deshacer, búsqueda, ajustes, fijar, pantalla completa) sigue en su sitio."
 }
