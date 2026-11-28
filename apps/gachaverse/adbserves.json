@@ -1,10 +1,10 @@
 {
   "id": "gachaverse",
-  "version": "2.2.0",
-  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/gachaverse-v2.2.0/gachaverse-2.2.0-win-x64.zip",
-  "size": 501281625,
-  "sha256": "876ecfe9bede7702aeb0c0270cf3422211c90bca6d8f3a345bf116c8a89cf121",
+  "version": "2.2.1",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/gachaverse-v2.2.1/gachaverse-2.2.1-win-x64.zip",
+  "size": 501282235,
+  "sha256": "1d60d90ef29309be72437e7b9a6b7140924c02d97660b1f7683579afc9d13148",
   "exe": "Dani-Ba Gachaverse.exe",
-  "publishedAt": "2026-11-28T14:38:45.241Z",
-  "notes": "Barra superior estándar de ADBServes: sigue oculta y se abre con ESC o acercando el ratón arriba, ahora con los mismos minimizar, maximizar/restaurar y cerrar que el resto de apps, y la pantalla actual junto al nombre."
+  "publishedAt": "2026-11-28T15:40:25.157Z",
+  "notes": "Barra superior estÃ¡ndar v1.1.1: se detecta bien la salida de pantalla completa."
 }
