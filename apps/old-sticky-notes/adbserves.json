@@ -1,10 +1,10 @@
 {
   "id": "old-sticky-notes",
-  "version": "1.1.1",
-  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/old-sticky-notes-v1.1.1/old-sticky-notes-1.1.1-win-x64.zip",
-  "size": 165642206,
-  "sha256": "9fc6757b10f41c7ccb129f4cf73d464612a174d2e52039f106dd4980c60cfa84",
+  "version": "1.1.2",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/old-sticky-notes-v1.1.2/old-sticky-notes-1.1.2-win-x64.zip",
+  "size": 165641400,
+  "sha256": "7c965e5603755afb4286e4c7f5341457f1e648c488a2a5a4f5eb849d20bbac70",
   "exe": "Old Sticky Notes.exe",
-  "publishedAt": "2026-11-28T15:38:20.243Z",
-  "notes": "Barra superior estándar v1.1.1: se detecta bien la salida de pantalla completa."
+  "publishedAt": "2026-11-29T04:23:59.418Z",
+  "notes": "Configuración ya no tiene apartado de actualizaciones: las actualizaciones llegan desde ADBServes al abrirla."
 }
