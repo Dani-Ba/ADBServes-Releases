@@ -1,10 +1,10 @@
 {
   "id": "mirror",
-  "version": "0.2.1",
-  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/mirror-v0.2.1/mirror-0.2.1-win-x64.zip",
-  "size": 160010012,
-  "sha256": "28e00e19a08832fb22156bc3d6a235d6d0c11b26d72e84525bd861a0857f3fa4",
+  "version": "0.2.2",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/mirror-v0.2.2/mirror-0.2.2-win-x64.zip",
+  "size": 160009219,
+  "sha256": "9b6b48319035656232f074d457e9a0416131c4381ae64c2dd378903e477c3834",
   "exe": "Dani-Ba Mirror.exe",
-  "publishedAt": "2026-11-28T15:39:05.481Z",
-  "notes": "Barra superior estándar v1.1.1: se detecta bien la salida de pantalla completa."
+  "publishedAt": "2026-11-29T04:23:33.464Z",
+  "notes": "Ajustes ya no tiene apartado de actualizaciones de la app: las actualizaciones llegan desde ADBServes al abrirla."
 }
