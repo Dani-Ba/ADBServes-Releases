@@ -1,10 +1,10 @@
 {
   "id": "twitch-drops",
-  "version": "0.2.1",
-  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/twitch-drops-v0.2.1/twitch-drops-0.2.1-win-x64.zip",
-  "size": 112626146,
-  "sha256": "d223f9037fc9fd106458beeb493a8a90bbf8eae4cc1990c3d483cbbf7f375214",
+  "version": "0.2.2",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/twitch-drops-v0.2.2/twitch-drops-0.2.2-win-x64.zip",
+  "size": 112626216,
+  "sha256": "9e352a9a49b72a31262598653b662a3ed965077806caec9d777d6d4f722f19d7",
   "exe": "Twitch Drops Manager.exe",
-  "publishedAt": "2026-11-28T15:37:23.907Z",
-  "notes": "Barra superior estándar v1.1.1: se detecta bien la salida de pantalla completa."
+  "publishedAt": "2026-11-29T04:24:18.869Z",
+  "notes": "Cambio interno: el identificador de Twitch se empaqueta en su propio archivo de configuración, sin ningún .env. Al usarla no cambia nada."
 }
