@@ -1,10 +1,10 @@
 {
   "id": "yokai-dex",
-  "version": "0.1.2",
-  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/yokai-dex-v0.1.2/yokai-dex-0.1.2-win-x64.zip",
-  "size": 159564769,
-  "sha256": "1976f36bd125d635b2e3bab02123eebe7b729271ecbc44726ce646c97130302e",
+  "version": "0.1.3",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/yokai-dex-v0.1.3/yokai-dex-0.1.3-win-x64.zip",
+  "size": 159564794,
+  "sha256": "50a573b977a5b8bba095c9eaf980d42d222d342bc856586e2f31cf89608c4e98",
   "exe": "Yo-kai Dex.exe",
-  "publishedAt": "2026-11-28T15:36:51.578Z",
-  "notes": "Barra superior estándar v1.1.1: se detecta bien la salida de pantalla completa."
+  "publishedAt": "2026-11-30T17:44:04.299Z",
+  "notes": "La consola de desarrollador ya no se puede abrir en la app instalada."
 }
