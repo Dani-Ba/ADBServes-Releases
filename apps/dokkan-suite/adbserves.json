@@ -1,10 +1,10 @@
 {
   "id": "dokkan-suite",
-  "version": "0.2.0",
-  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/dokkan-suite-v0.2.0/dokkan-suite-0.2.0-win-x64.zip",
-  "size": 166195943,
-  "sha256": "b2c20ce646b3f997ed9d9fc53b6e4d7208762a044e51e0e3e5cb5ef8d35850fd",
+  "version": "0.2.1",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/dokkan-suite-v0.2.1/dokkan-suite-0.2.1-win-x64.zip",
+  "size": 166824561,
+  "sha256": "4c2152657db31775809969510425efb5995279e2cbfb43170eea791e0c8f0ef7",
   "exe": "Dokkan Suite.exe",
-  "publishedAt": "2026-11-30T02:03:17.022Z",
-  "notes": "Nueva barra de ventana, como en el resto de apps de ADBServes. Abrirla otra vez ya no abre una segunda copia: trae al frente la que tienes abierta, y «Detener» del launcher la cierra. La Partida asistida sigue en entrenamiento y mejorará en las próximas 0.2.x."
+  "publishedAt": "2026-11-30T17:46:50.334Z",
+  "notes": "Escáner en directo: el juego se ve en tiempo real desde la Dex y la Ruleta, se puede grabar y repasar después, y el emulador se puede controlar también por scrcpy. La lectura de la caja y el bot miran ahora el vídeo en directo, los equipos explican por qué llevan a cada personaje y la consola de desarrollador ya no se puede abrir."
 }
