@@ -1,10 +1,10 @@
 {
   "id": "old-sticky-notes",
-  "version": "1.1.2",
-  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/old-sticky-notes-v1.1.2/old-sticky-notes-1.1.2-win-x64.zip",
-  "size": 165641400,
-  "sha256": "7c965e5603755afb4286e4c7f5341457f1e648c488a2a5a4f5eb849d20bbac70",
+  "version": "1.1.3",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/old-sticky-notes-v1.1.3/old-sticky-notes-1.1.3-win-x64.zip",
+  "size": 165641678,
+  "sha256": "cf5d5eb9af6aeac90c68d54602076c095bacd973701d75c8c98b2472d35d4c9c",
   "exe": "Old Sticky Notes.exe",
-  "publishedAt": "2026-11-29T04:23:59.418Z",
-  "notes": "Configuración ya no tiene apartado de actualizaciones: las actualizaciones llegan desde ADBServes al abrirla."
+  "publishedAt": "2026-11-30T17:40:47.718Z",
+  "notes": "La consola de desarrollador ya no se puede abrir en la app instalada."
 }
