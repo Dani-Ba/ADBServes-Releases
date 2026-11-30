@@ -1,10 +1,10 @@
 {
   "id": "twitch-drops",
-  "version": "0.2.2",
-  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/twitch-drops-v0.2.2/twitch-drops-0.2.2-win-x64.zip",
-  "size": 112626216,
-  "sha256": "9e352a9a49b72a31262598653b662a3ed965077806caec9d777d6d4f722f19d7",
+  "version": "0.2.3",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/twitch-drops-v0.2.3/twitch-drops-0.2.3-win-x64.zip",
+  "size": 112626366,
+  "sha256": "1e4225cb92ec7eddd2c5624724996f0639596ae0d905d48ad4f9cc4425fa5a8a",
   "exe": "Twitch Drops Manager.exe",
-  "publishedAt": "2026-11-29T04:24:18.869Z",
-  "notes": "Cambio interno: el identificador de Twitch se empaqueta en su propio archivo de configuración, sin ningún .env. Al usarla no cambia nada."
+  "publishedAt": "2026-11-30T17:42:28.504Z",
+  "notes": "La consola de desarrollador ya no se puede abrir en la app instalada."
 }
