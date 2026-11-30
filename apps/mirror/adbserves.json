@@ -1,10 +1,10 @@
 {
   "id": "mirror",
-  "version": "0.2.2",
-  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/mirror-v0.2.2/mirror-0.2.2-win-x64.zip",
-  "size": 160009219,
-  "sha256": "9b6b48319035656232f074d457e9a0416131c4381ae64c2dd378903e477c3834",
+  "version": "0.2.3",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/mirror-v0.2.3/mirror-0.2.3-win-x64.zip",
+  "size": 160009141,
+  "sha256": "28ab9f773b54fb01f5faf2a5f2d16e4b8fe28553d3774b40d1288d808be34341",
   "exe": "Dani-Ba Mirror.exe",
-  "publishedAt": "2026-11-29T04:23:33.464Z",
-  "notes": "Ajustes ya no tiene apartado de actualizaciones de la app: las actualizaciones llegan desde ADBServes al abrirla."
+  "publishedAt": "2026-11-30T17:43:19.735Z",
+  "notes": "La consola de desarrollador ya no se puede abrir en la app instalada."
 }
