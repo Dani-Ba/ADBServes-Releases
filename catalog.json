@@ -94,6 +94,7 @@
       "icon": "icon.png",
       "cover": "cover.jpg",
       "screenshots": [],
+      "singleInstanceSince": "0.2.0",
       "persist": [
         "datos",
         "cache"
