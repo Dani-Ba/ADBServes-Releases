@@ -1,10 +1,10 @@
 {
   "id": "dokkan-suite",
-  "version": "0.1.0",
-  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/dokkan-suite-v0.1.0/dokkan-suite-0.1.0-win-x64.zip",
-  "size": 158172343,
-  "sha256": "2163c948f78216ffcff241dc9d6bdfe7e84e02594558244dc2e3dd33037bdc42",
+  "version": "0.2.0",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/dokkan-suite-v0.2.0/dokkan-suite-0.2.0-win-x64.zip",
+  "size": 166195943,
+  "sha256": "b2c20ce646b3f997ed9d9fc53b6e4d7208762a044e51e0e3e5cb5ef8d35850fd",
   "exe": "Dokkan Suite.exe",
-  "publishedAt": "2026-11-28T01:53:59.105Z",
-  "notes": "Primera versión en ADBServes: la Dex (personajes, fichas, equipos y caja) y la Ruleta en una sola app."
+  "publishedAt": "2026-11-30T02:03:17.022Z",
+  "notes": "Nueva barra de ventana, como en el resto de apps de ADBServes. Abrirla otra vez ya no abre una segunda copia: trae al frente la que tienes abierta, y «Detener» del launcher la cierra. La Partida asistida sigue en entrenamiento y mejorará en las próximas 0.2.x."
 }
