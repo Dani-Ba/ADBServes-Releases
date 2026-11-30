@@ -1,10 +1,10 @@
 {
   "id": "gachaverse",
-  "version": "2.2.1",
-  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/gachaverse-v2.2.1/gachaverse-2.2.1-win-x64.zip",
-  "size": 501282235,
-  "sha256": "1d60d90ef29309be72437e7b9a6b7140924c02d97660b1f7683579afc9d13148",
+  "version": "2.2.2",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/gachaverse-v2.2.2/gachaverse-2.2.2-win-x64.zip",
+  "size": 445997819,
+  "sha256": "8582acd5f825e4f73d15fbf55341b3db5a5888077254fd8b1857fff36e219100",
   "exe": "Dani-Ba Gachaverse.exe",
-  "publishedAt": "2026-11-28T15:40:25.157Z",
-  "notes": "Barra superior estándar v1.1.1: se detecta bien la salida de pantalla completa."
+  "publishedAt": "2026-11-30T17:41:53.971Z",
+  "notes": "La consola de desarrollador ya no se puede abrir en la app instalada."
 }
