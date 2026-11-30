@@ -1,10 +1,10 @@
 {
   "id": "dokkan-suite",
-  "version": "0.2.2",
-  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/dokkan-suite-v0.2.2/dokkan-suite-0.2.2-win-x64.zip",
-  "size": 166830526,
-  "sha256": "33d1e1a7d4b6ba7f5292260645be49fb1110a1ed76587d3947b20c0f4b55f2ff",
+  "version": "0.2.3",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/dokkan-suite-v0.2.3/dokkan-suite-0.2.3-win-x64.zip",
+  "size": 167573235,
+  "sha256": "1e54d59ebeae7f14eb675b742de7f88174c01d90ba54b1018f6dbe8f8d895ea5",
   "exe": "Dokkan Suite.exe",
-  "publishedAt": "2026-11-30T18:27:44.234Z",
-  "notes": "Elige en Ajustes cómo se toca el emulador, ADB o scrcpy: es un solo ajuste para toda la app y también se puede cambiar desde el lector de la caja, la partida asistida y el escáner."
+  "publishedAt": "2026-11-30T18:47:14.595Z",
+  "notes": "Si en el equipo no hay adb, la app lo busca también junto a los emuladores instalados en cualquier unidad y, si no lo encuentra, puede descargar el oficial de Google (con scrcpy elegido lo hace sola). scrcpy se conecta en cuanto eliges el dispositivo, arranca el servidor adb si hace falta, funciona en emuladores con Android antiguo y, si falla, explica qué hacer."
 }
