@@ -1,10 +1,10 @@
 {
   "id": "dokkan-suite",
-  "version": "0.2.3",
-  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/dokkan-suite-v0.2.3/dokkan-suite-0.2.3-win-x64.zip",
-  "size": 167573235,
-  "sha256": "1e54d59ebeae7f14eb675b742de7f88174c01d90ba54b1018f6dbe8f8d895ea5",
+  "version": "0.2.4",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/dokkan-suite-v0.2.4/dokkan-suite-0.2.4-win-x64.zip",
+  "size": 167588349,
+  "sha256": "6caf89743a01556375ac54d88ddf5fa406897549ec6d42749ef3c6e2f9f71029",
   "exe": "Dokkan Suite.exe",
-  "publishedAt": "2026-11-30T18:47:14.595Z",
-  "notes": "Si en el equipo no hay adb, la app lo busca también junto a los emuladores instalados en cualquier unidad y, si no lo encuentra, puede descargar el oficial de Google (con scrcpy elegido lo hace sola). scrcpy se conecta en cuanto eliges el dispositivo, arranca el servidor adb si hace falta, funciona en emuladores con Android antiguo y, si falla, explica qué hacer."
+  "publishedAt": "2026-12-01T00:02:41.665Z",
+  "notes": "Partida asistida más lista: quita el BONUS cuando no deja entrar en una dificultad sin completar, reconoce los personajes y amigos vetados en niveles restringidos y, si ningún amigo bufa al equipo, coge el mejor posible. Con botín extra ofrece dos equipos, el óptimo y el de más botín, y no lo deshace en la partida siguiente. Comida y llaves a 0 significan sin tope, se lee mejor el % de botín y la energía, y el bot entiende el «Filtro de eventos»."
 }
