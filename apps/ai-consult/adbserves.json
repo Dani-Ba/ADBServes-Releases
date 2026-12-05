@@ -1,10 +1,10 @@
 {
   "id": "ai-consult",
-  "version": "0.1.0",
-  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/ai-consult-v0.1.0/ai-consult-0.1.0-win-x64.zip",
-  "size": 159944831,
-  "sha256": "7bb025e7d5567096d2b0c1b9bf876f161c615d72f1fea14a0a867ceccdce76f2",
+  "version": "0.1.1",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/ai-consult-v0.1.1/ai-consult-0.1.1-win-x64.zip",
+  "size": 160084735,
+  "sha256": "8568361708414e8d95d5c91444dcc9b6b548acafeb0f3bc964d7f77174344d72",
   "exe": "Dani-Ba AI Consult.exe",
-  "publishedAt": "2026-12-05T02:45:49.510Z",
-  "notes": "Primera versión: sigue en directo tus sesiones de Claude Code, con su chat, sus Workflows y agentes con los tokens de cada uno, sus tareas en segundo plano, sus procesos y el uso que te queda del plan. Desde la app puedes cerrar un proceso o una sesión entera."
+  "publishedAt": "2026-12-05T16:22:51.757Z",
+  "notes": "Logo nuevo. Si tu plan tiene límite semanal de Fable, ahora aparece en el panel de uso. Las pestañas Workflows, Agentes y Tareas cuentan entre paréntesis solo lo que está en marcha."
 }
