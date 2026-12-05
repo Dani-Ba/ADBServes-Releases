@@ -99,6 +99,19 @@
         "datos",
         "cache"
       ]
+    },
+    {
+      "id": "ai-consult",
+      "name": "Dani-Ba AI Consult",
+      "exe": "Dani-Ba AI Consult.exe",
+      "productName": "Dani-Ba AI Consult",
+      "tagline": "Tus sesiones de Claude, a la vista.",
+      "description": "Sigue en directo tus sesiones de Claude Code: su chat, sus Workflows y agentes, sus procesos y el uso que te queda.",
+      "accent": "#ff8c42",
+      "icon": "icon.png",
+      "cover": "cover.jpg",
+      "screenshots": [],
+      "singleInstanceSince": "0.1.0"
     }
   ]
 }
