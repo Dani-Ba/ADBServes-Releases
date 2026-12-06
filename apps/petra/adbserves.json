@@ -1,0 +1,10 @@
+{
+  "id": "petra",
+  "version": "0.1.0",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/petra-v0.1.0/petra-0.1.0-win-x64.zip",
+  "size": 162242511,
+  "sha256": "afa9c6a622e7b01aa43752fcf20f057d8fef4776136fdad1cd4b26e0a147d99e",
+  "exe": "Petra.exe",
+  "publishedAt": "2026-12-06T06:37:31.221Z",
+  "notes": "Petra llega a ADBServes: dale órdenes por voz o por texto para abrir apps y juegos, buscar, poner música y series, manejar el volumen y escribir tus mensajes."
+}
