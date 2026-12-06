@@ -114,6 +114,19 @@
       "singleInstanceSince": "0.1.0"
     },
     {
+      "id": "branches",
+      "name": "Dani-Ba Branches",
+      "exe": "Dani-Ba Branches.exe",
+      "productName": "Dani-Ba Branches",
+      "tagline": "Tus repos Git, rama a rama.",
+      "description": "Guarda tus repositorios Git y mira su historial y sus ramas en un gráfico con el que trabajas, junto a una terminal que completa ramas y avisa antes de perder cambios.",
+      "accent": "#3b82f6",
+      "icon": "icon.png",
+      "cover": "cover.jpg",
+      "screenshots": [],
+      "singleInstanceSince": "0.1.0"
+    },
+    {
       "id": "ai-consult",
       "name": "Dani-Ba AI Consult",
       "exe": "Dani-Ba AI Consult.exe",
