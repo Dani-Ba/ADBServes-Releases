@@ -1,10 +1,10 @@
 {
   "id": "ai-consult",
-  "version": "0.1.1",
-  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/ai-consult-v0.1.1/ai-consult-0.1.1-win-x64.zip",
-  "size": 160084735,
-  "sha256": "8568361708414e8d95d5c91444dcc9b6b548acafeb0f3bc964d7f77174344d72",
+  "version": "0.1.2",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/ai-consult-v0.1.2/ai-consult-0.1.2-win-x64.zip",
+  "size": 160086473,
+  "sha256": "fe05fb6cf41b766918f94931ff5d12fd867ea86e0d17d14ae0ec64230bbc1603",
   "exe": "Dani-Ba AI Consult.exe",
-  "publishedAt": "2026-12-05T16:22:51.757Z",
-  "notes": "Logo nuevo. Si tu plan tiene límite semanal de Fable, ahora aparece en el panel de uso. Las pestañas Workflows, Agentes y Tareas cuentan entre paréntesis solo lo que está en marcha."
+  "publishedAt": "2026-12-06T00:10:28.704Z",
+  "notes": "Ahora sí aparece el uso de Fable, con su propia barra en el panel de uso. El panel también muestra cómo se ha repartido el uso de los últimos 7 días entre Claude Code, Chats, Cowork y Otros. Con lector de pantalla, los errores se anuncian al momento."
 }
