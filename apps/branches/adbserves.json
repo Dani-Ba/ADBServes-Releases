@@ -1,0 +1,10 @@
+{
+  "id": "branches",
+  "version": "0.1.0",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/branches-v0.1.0/branches-0.1.0-win-x64.zip",
+  "size": 164618502,
+  "sha256": "7ddd2fd9b577ce0674af614e9c2596eb8fb0dd1e02315c85566461185215208a",
+  "exe": "Dani-Ba Branches.exe",
+  "publishedAt": "2026-12-06T11:15:14.141Z",
+  "notes": "Primera versión de Dani-Ba Branches: guarda tus repositorios Git, mira su historial y sus ramas en un gráfico con el que trabajas (fusionar, rebase, cherry-pick, subir y bajar) y usa una terminal que completa ramas y avisa antes de perder cambios."
+}
