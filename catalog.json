@@ -101,6 +101,19 @@
       ]
     },
     {
+      "id": "petra",
+      "name": "Petra",
+      "exe": "Petra.exe",
+      "productName": "Petra",
+      "tagline": "Tu PC, a tus órdenes por voz o texto.",
+      "description": "Asistente de órdenes por voz y texto: abre apps y juegos, busca, pone música y series, maneja el volumen y escribe tus mensajes.",
+      "accent": "#7c5cff",
+      "icon": "icon.png",
+      "cover": "cover.jpg",
+      "screenshots": [],
+      "singleInstanceSince": "0.1.0"
+    },
+    {
       "id": "ai-consult",
       "name": "Dani-Ba AI Consult",
       "exe": "Dani-Ba AI Consult.exe",
