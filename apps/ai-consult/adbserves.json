@@ -1,10 +1,10 @@
 {
   "id": "ai-consult",
-  "version": "0.1.2",
-  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/ai-consult-v0.1.2/ai-consult-0.1.2-win-x64.zip",
-  "size": 160086473,
-  "sha256": "fe05fb6cf41b766918f94931ff5d12fd867ea86e0d17d14ae0ec64230bbc1603",
+  "version": "0.1.3",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/ai-consult-v0.1.3/ai-consult-0.1.3-win-x64.zip",
+  "size": 160094012,
+  "sha256": "79c9615aaaaefdbaa27876346923ef2c6b01041889cd4396963e49fe6c1e2437",
   "exe": "Dani-Ba AI Consult.exe",
-  "publishedAt": "2026-12-06T00:10:28.704Z",
-  "notes": "Ahora sí aparece el uso de Fable, con su propia barra en el panel de uso. El panel también muestra cómo se ha repartido el uso de los últimos 7 días entre Claude Code, Chats, Cowork y Otros. Con lector de pantalla, los errores se anuncian al momento."
+  "publishedAt": "2026-12-06T06:32:09.148Z",
+  "notes": "Nueva sección de Ajustes (con el engranaje de la barra o Ctrl+,), con el interruptor «Quitar las animaciones» y la lista de atajos de teclado, que también se abre con F1. Con la ventana pequeña o con zoom, en los diálogos y paneles solo se desplaza el contenido y los botones quedan a la vista; la línea de estado de las sesiones ya no se corta. La app instalada ya no se deja abrir con opciones de depuración."
 }
