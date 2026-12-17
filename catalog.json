@@ -138,6 +138,19 @@
       "cover": "cover.jpg",
       "screenshots": [],
       "singleInstanceSince": "0.1.0"
+    },
+    {
+      "id": "pixipet",
+      "name": "PixiPet",
+      "exe": "PixiPet.exe",
+      "productName": "PixiPet",
+      "tagline": "Tu compañero, atento a lo que haces.",
+      "description": "Una mascota de escritorio que reacciona a lo que haces en el PC y a lo que hace Claude Code, con personajes que tú mismo importas.",
+      "accent": "#a3e635",
+      "icon": "icon.png",
+      "cover": "cover.jpg",
+      "screenshots": [],
+      "singleInstanceSince": "0.1.0"
     }
   ]
 }
