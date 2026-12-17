@@ -1,0 +1,10 @@
+{
+  "id": "fenestra",
+  "version": "0.1.0",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/fenestra-v0.1.0/fenestra-0.1.0-win-x64.zip",
+  "size": 159908615,
+  "sha256": "c53392fdab6794068719f486d1813d91b14576fce0225fa16dd0fe04cb67a10d",
+  "exe": "Fenestra.exe",
+  "publishedAt": "2026-12-17T23:48:59.742Z",
+  "notes": "Primera versión: tus servicios web (YouTube, YouTube Music, Spotify o la web que quieras) como una app, con la barra escondida, macros con su atajo y extensiones de Chrome."
+}
