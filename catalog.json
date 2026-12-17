@@ -151,6 +151,19 @@
       "cover": "cover.jpg",
       "screenshots": [],
       "singleInstanceSince": "0.1.0"
+    },
+    {
+      "id": "fenestra",
+      "name": "Fenestra",
+      "exe": "Fenestra.exe",
+      "productName": "Fenestra",
+      "tagline": "Tus webs de siempre, cada una a un clic.",
+      "description": "Tus servicios web (YouTube, YouTube Music, Spotify…) como una app de escritorio, con la barra escondida, macros y extensiones de Chrome.",
+      "accent": "#e879f9",
+      "icon": "icon.png",
+      "cover": "cover.jpg",
+      "screenshots": [],
+      "singleInstanceSince": "0.1.0"
     }
   ]
 }
