@@ -1,0 +1,10 @@
+{
+  "id": "pixipet",
+  "version": "0.1.0",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/pixipet-v0.1.0/pixipet-0.1.0-win-x64.zip",
+  "size": 165056549,
+  "sha256": "62ef205716cfa14b97153c544e0476b7c081c0e52cc7d4f683b44dd877003f3a",
+  "exe": "PixiPet.exe",
+  "publishedAt": "2026-12-17T22:42:14.320Z",
+  "notes": "Primera versión de PixiPet: una mascota que vive en tu escritorio, pasea por la pantalla y reacciona a lo que haces (escribir, leer, ver vídeos, escuchar música, jugar, descargar o estar en una llamada) y a lo que hace Claude Code. Trae a Pixi de serie y puedes importar tus propios personajes."
+}
