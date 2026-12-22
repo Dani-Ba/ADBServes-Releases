@@ -1,10 +1,10 @@
 {
   "id": "branches",
-  "version": "0.2.0",
-  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/branches-v0.2.0/branches-0.2.0-win-x64.zip",
-  "size": 164413687,
-  "sha256": "c076c5359d167c07213a5f31163415b35d4b2c80ba532b8860780881a9652a6d",
+  "version": "0.2.1",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/branches-v0.2.1/branches-0.2.1-win-x64.zip",
+  "size": 164413630,
+  "sha256": "15cc1a6023a0b0629473bc14fbeaab3be35f3e9977cd756f436a772fad05885b",
   "exe": "Dani-Ba Branches.exe",
-  "publishedAt": "2026-12-22T09:47:37.463Z",
-  "notes": "El historial, ahora como un río: cada rama es más ancha cuanto más cambió cada commit, con lo añadido a un lado y lo borrado al otro. Al elegir un commit se enciende todo su historial y se abre en su sitio con los archivos que cambió. Encima, un panorama enseña el historial de un vistazo y te lleva a cualquier punto con un clic. Los cambios sin commit son una gota que aún no ha caído al río."
+  "publishedAt": "2026-12-22T10:16:45.323Z",
+  "notes": "Mientras la terminal arranca ahora se lee «Abriendo la terminal…». El aviso de que no está abierta, con Reintentar, solo sale si de verdad ha fallado."
 }
