@@ -1,10 +1,10 @@
 {
   "id": "lectivum",
-  "version": "0.1.0",
-  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/lectivum-v0.1.0/lectivum-0.1.0-win-x64.zip",
-  "size": 242893210,
-  "sha256": "34d6f902be7b5c16e6abf6c3f9cd19b2ec337465614a4941a01ec9514d26e83b",
+  "version": "0.1.1",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/lectivum-v0.1.1/lectivum-0.1.1-win-x64.zip",
+  "size": 242899949,
+  "sha256": "44bd90817248e9285c0fc19db48c13c8013ae5618d58a78a112ca8e5026d79a5",
   "exe": "Lectivum.exe",
-  "publishedAt": "2026-12-23T08:23:51.212Z",
-  "notes": "Primera versión de Lectivum: lee tus PDF y EPUB y márcalos con posits de colores, niveles y símbolos, según tu propio método de lectura.\n\n- Lee en modo libro, con hojas que se pasan con el ratón, la rueda o el teclado, o de una en una. Los PDF también se leen en scroll continuo.\n- Adapta las categorías, los niveles y los símbolos con plantillas y paletas.\n- Escribe la reflexión y las hipótesis de cada libro, y busca en todos tus posits a la vez.\n- Repasa lo importante con el repaso espaciado, y relaciona ideas de distintos libros en el mapa, con sugerencias de posits parecidos.\n- Mira qué marcas más en las estadísticas.\n- Exporta un libro a Markdown o guarda una copia de toda la biblioteca.\n\nFunciona sin conexión, y tus libros no salen de tu PC."
+  "publishedAt": "2026-12-23T09:10:50.115Z",
+  "notes": "Más sitio para leer, y varios arreglos.\n\n- Solo lectura: un botón nuevo en la barra superior (Ctrl+L) quita los dos paneles mientras lees, y el libro ocupa toda la ventana. Los paneles vuelven al apagarlo o al ir a la biblioteca.\n- La ventana se abre con el tamaño y en el sitio en que la dejaste, y maximizada si lo estaba.\n- «Todos los libros» y las carpetas funcionan también con un libro abierto: lo cierran y te llevan a la biblioteca.\n- Al cambiar de libro, la lista de la biblioteca ya no salta un momento a «Todos los libros».\n- Los diálogos, como la ficha del libro, ya no quedan cortados por la barra superior.\n- Barra superior renovada."
 }
