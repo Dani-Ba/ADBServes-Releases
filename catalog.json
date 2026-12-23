@@ -140,6 +140,19 @@
       "singleInstanceSince": "0.1.0"
     },
     {
+      "id": "lectivum",
+      "name": "Lectivum",
+      "exe": "Lectivum.exe",
+      "productName": "Lectivum",
+      "tagline": "Tus lecturas, marcadas con método.",
+      "description": "Lector de PDF y EPUB con posits digitales de colores, niveles y símbolos, según tu propio método de lectura.",
+      "accent": "#2dd4bf",
+      "icon": "icon.png",
+      "cover": "cover.jpg",
+      "screenshots": [],
+      "singleInstanceSince": "0.1.0"
+    },
+    {
       "id": "pixipet",
       "name": "PixiPet",
       "exe": "PixiPet.exe",
