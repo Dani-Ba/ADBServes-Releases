@@ -1,10 +1,10 @@
 {
   "id": "ai-consult",
-  "version": "0.1.4",
-  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/ai-consult-v0.1.4/ai-consult-0.1.4-win-x64.zip",
-  "size": 160096197,
-  "sha256": "0dc452adfc524a68b8479ca07c7676b296e8bf215280f32ab60c50c2b600d148",
+  "version": "0.1.5",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/ai-consult-v0.1.5/ai-consult-0.1.5-win-x64.zip",
+  "size": 160101450,
+  "sha256": "e3234f868330f04c11071515cc43441e37cb8be93d837912c9a69b3db2e14862",
   "exe": "Dani-Ba AI Consult.exe",
-  "publishedAt": "2026-12-17T22:42:35.157Z",
-  "notes": "Las tareas en segundo plano ya no salen «en marcha» cuando no lo están: se entienden los avisos que llegan con la sesión ocupada o que nombran varias tareas a la vez, las tareas paradas con TaskStop y las detenidas, y las órdenes normales y las de los subagentes ya no aparecen como tareas. Las órdenes que pasan solas a segundo plano por tardar demasiado salen con su nombre. Un agente que había terminado y se vuelve a lanzar sale otra vez como «trabajando» y cuenta entre los activos. Las preguntas de Claude se ven en el chat como una tarjeta con sus opciones y la respuesta elegida marcada, en lugar del texto en bruto."
+  "publishedAt": "2026-12-23T09:44:09.780Z",
+  "notes": "Una sesión con algo en marcha sale como activa aunque Claude esté esperando tu respuesta: con una tarea en segundo plano (de Bash o de PowerShell) o un Workflow, su punto se llena, sube entre las primeras de la lista y dice cuántas tareas corren («esperando · VS Code · 1 tarea en marcha»). La barra superior pasa a la versión 2.2.2 del estándar, con la misma forma de siempre: sin el foco se apaga también la parte de la app, y con la ventana estrecha nada se mete debajo de los botones de ventana."
 }
