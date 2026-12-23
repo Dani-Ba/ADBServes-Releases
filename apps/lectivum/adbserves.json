@@ -1,0 +1,10 @@
+{
+  "id": "lectivum",
+  "version": "0.1.0",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/lectivum-v0.1.0/lectivum-0.1.0-win-x64.zip",
+  "size": 242893210,
+  "sha256": "34d6f902be7b5c16e6abf6c3f9cd19b2ec337465614a4941a01ec9514d26e83b",
+  "exe": "Lectivum.exe",
+  "publishedAt": "2026-12-23T08:23:51.212Z",
+  "notes": "Primera versión de Lectivum: lee tus PDF y EPUB y márcalos con posits de colores, niveles y símbolos, según tu propio método de lectura.\n\n- Lee en modo libro, con hojas que se pasan con el ratón, la rueda o el teclado, o de una en una. Los PDF también se leen en scroll continuo.\n- Adapta las categorías, los niveles y los símbolos con plantillas y paletas.\n- Escribe la reflexión y las hipótesis de cada libro, y busca en todos tus posits a la vez.\n- Repasa lo importante con el repaso espaciado, y relaciona ideas de distintos libros en el mapa, con sugerencias de posits parecidos.\n- Mira qué marcas más en las estadísticas.\n- Exporta un libro a Markdown o guarda una copia de toda la biblioteca.\n\nFunciona sin conexión, y tus libros no salen de tu PC."
+}
