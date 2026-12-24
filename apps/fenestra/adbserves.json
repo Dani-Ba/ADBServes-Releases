@@ -1,10 +1,10 @@
 {
   "id": "fenestra",
-  "version": "0.1.1",
-  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/fenestra-v0.1.1/fenestra-0.1.1-win-x64.zip",
-  "size": 159937612,
-  "sha256": "17a1120daf5ed8d44ad5a98a7ed9501385ecb55594580e1620eadc40499b9ae1",
+  "version": "0.1.2",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/fenestra-v0.1.2/fenestra-0.1.2-win-x64.zip",
+  "size": 160319576,
+  "sha256": "c1c50e0f43e1dd118c8b44c695bead10bd03d29158702b909726b17f93e3b6de",
   "exe": "Fenestra.exe",
-  "publishedAt": "2026-12-22T15:20:08.192Z",
-  "notes": "Las extensiones ya pueden pedir permisos: por ejemplo, BetterTTV se activa en YouTube desde su menú y Fenestra te pregunta antes. Lo que permitas se quita en Ajustes › Extensiones.\n\n- Las extensiones salen en el idioma de Windows, si lo traen.\n- Si la versión nueva de una extensión pide un permiso delicado, como leer tu historial, no se usa hasta que lo revises.\n- Los diálogos y el Inicio se colocan según tus pantallas de verdad, también con una sola pantalla grande.\n- Si no hay conexión o no se encuentra la web de un servicio, se vuelve a intentar sola.\n- Cuando hay más avisos de los que caben, un difuminado con una flecha lo indica.\n- Las preguntas de permisos no se contestan con un clic o una tecla por accidente."
+  "publishedAt": "2026-12-24T13:10:26.733Z",
+  "notes": "Las extensiones funcionan casi como en Chrome: AdBlock y los demás bloqueadores quitan los anuncios de YouTube, y su contador sale en el menú Extensiones. Y la Chrome Web Store se abre dentro de Fenestra: busca una extensión, instálala y quítala sin salir de la app.\n\n- Menú del clic derecho en las webs: copiar, cortar, pegar, enlaces, imágenes y lo que añadan tus extensiones.\n- Las extensiones ya pueden mostrar notificaciones, usar atajos de teclado, usar las cookies de las webs a las que llegan y subir el volumen de una web.\n- Scripts de usuario con Tampermonkey y Violentmonkey. Van apagados: los activas tú en Ajustes › Extensiones.\n- Al actualizar, un aviso te dice qué pueden hacer ahora las extensiones que ya tenías.\n- Los menús y los diálogos caben y se usan enteros también en ventanas pequeñas o muy ampliadas.\n- «Quitar» y los errores salen en rojo."
 }
