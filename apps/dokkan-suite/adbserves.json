@@ -1,10 +1,13 @@
 {
   "id": "dokkan-suite",
-  "version": "0.2.4",
-  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/dokkan-suite-v0.2.4/dokkan-suite-0.2.4-win-x64.zip",
-  "size": 167588349,
-  "sha256": "6caf89743a01556375ac54d88ddf5fa406897549ec6d42749ef3c6e2f9f71029",
+  "version": "0.3.0",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/dokkan-suite-v0.3.0/dokkan-suite-0.3.0-win-x64.zip",
+  "size": 269461569,
+  "sha256": "dd0eca3838507130b8e94a78dfb2bb311de6483c1074e4bc59fa24dbe78858a6",
   "exe": "Dokkan Suite.exe",
-  "publishedAt": "2026-12-01T00:02:41.665Z",
-  "notes": "Partida asistida más lista: quita el BONUS cuando no deja entrar en una dificultad sin completar, reconoce los personajes y amigos vetados en niveles restringidos y, si ningún amigo bufa al equipo, coge el mejor posible. Con botín extra ofrece dos equipos, el óptimo y el de más botín, y no lo deshace en la partida siguiente. Comida y llaves a 0 significan sin tope, se lee mejor el % de botín y la energía, y el bot entiende el «Filtro de eventos»."
+  "publishedAt": "2026-12-28T00:33:38.204Z",
+  "notes": "Dokkan Suite estrena base: la misma que el resto de apps de ADBServes. Al actualizar no pierdes nada: tu caja, tus equipos guardados, los filtros y las descargas siguen donde estaban.\n\nLo que vas a notar:\n- La Ruleta es una pestaña más. Sus siete modos están en una segunda fila y cada uno conserva su tirada al cambiar de modo.\n- Si sales de «Partida asistida» o cierras la ventana con el bot jugando, la app pregunta antes de detenerlo.\n- scrcpy y adb los pone el launcher de ADBServes, una sola copia para todas las apps que los usan.\n- La app gasta menos: las animaciones de las miniaturas se paran cuando no se ven y la lectura de la caja se detiene al salir de «Mi caja».\n- Barra de ventana actualizada.\n\nArreglado:\n- El creador de equipos proponía equipos de un solo personaje cuando dokkaninfo dejaba de dar las categorías. Ahora conserva las que ya conocía.\n- Saltar la animación de una invocación a medias ya no la deja esperando un toque.\n- Si la partida asistida se pasa de largo del nivel que busca en la lista, vuelve hacia arriba en vez de detenerse.\n\nLa Partida asistida sigue en entrenamiento.",
+  "needs": {
+    "scrcpy": "5.0.1"
+  }
 }
