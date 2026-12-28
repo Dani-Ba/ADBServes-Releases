@@ -1,10 +1,24 @@
 {
   "id": "petra",
-  "version": "0.1.0",
-  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/petra-v0.1.0/petra-0.1.0-win-x64.zip",
-  "size": 162242511,
-  "sha256": "afa9c6a622e7b01aa43752fcf20f057d8fef4776136fdad1cd4b26e0a147d99e",
+  "version": "0.1.1",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/petra-v0.1.1/petra-0.1.1-win-x64.zip",
+  "size": 162251597,
+  "sha256": "04e27310d70b5b310e3ae31afc5aa2ddfa088eba657c915c2a7353d7d794799f",
   "exe": "Petra.exe",
-  "publishedAt": "2026-12-06T06:37:31.221Z",
-  "notes": "Petra llega a ADBServes: dale órdenes por voz o por texto para abrir apps y juegos, buscar, poner música y series, manejar el volumen y escribir tus mensajes."
+  "publishedAt": "2026-12-28T00:25:00.090Z",
+  "notes": "Barra superior nueva, y todo cabe con la ventana pequeña y el texto al 200 %. Vuelven a poder descargarse las voces Carl, MLS 10246 y MLS 9972, que daban error.",
+  "optional": {
+    "whisper": {
+      "version": ">=1.9.2",
+      "for": "entender lo que le dictas"
+    },
+    "whisper-small": {
+      "version": ">=2024.10.29",
+      "for": "entender lo que le dictas"
+    },
+    "piper": {
+      "version": ">=2023.11.14",
+      "for": "hablar con voces naturales"
+    }
+  }
 }
