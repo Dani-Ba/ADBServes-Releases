@@ -178,5 +178,33 @@
       "screenshots": [],
       "singleInstanceSince": "0.1.0"
     }
+  ],
+  "dependencies": [
+    {
+      "id": "scrcpy",
+      "name": "scrcpy y adb",
+      "description": "Muestra y maneja un móvil o un emulador Android desde el PC.",
+      "versions": [
+        {
+          "version": "5.0.1",
+          "url": "https://github.com/Genymobile/scrcpy/releases/download/v5.0.1/scrcpy-win64-v5.0.1.zip",
+          "size": 11264634,
+          "sha256": "b12a2c4ee8be317422451fc7dcf8ee20a71b5ea7ef9ad73ddd825a25316227a5",
+          "files": [
+            "scrcpy.exe",
+            "adb.exe",
+            "scrcpy-server",
+            "AdbWinApi.dll",
+            "AdbWinUsbApi.dll",
+            "SDL3.dll",
+            "avcodec-63.dll",
+            "avformat-63.dll",
+            "avutil-61.dll",
+            "libusb-1.0.dll",
+            "swresample-7.dll"
+          ]
+        }
+      ]
+    }
   ]
 }
