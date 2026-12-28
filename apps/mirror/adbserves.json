@@ -1,10 +1,13 @@
 {
   "id": "mirror",
-  "version": "0.3.0",
-  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/mirror-v0.3.0/mirror-0.3.0-win-x64.zip",
-  "size": 161067128,
-  "sha256": "e902aae5ae1b812b6ea5d046ae46f6ee295d262005de2a08386d54e00c4fdb51",
+  "version": "0.3.1",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/mirror-v0.3.1/mirror-0.3.1-win-x64.zip",
+  "size": 160832407,
+  "sha256": "33e44cdeb37861de75cebc549b9de60533d0f99d5b4df389a4265c911108b327",
   "exe": "Dani-Ba Mirror.exe",
-  "publishedAt": "2026-12-17T22:09:06.096Z",
-  "notes": "Pantalla del PC: la pantalla o una ventana del PC se ve en el Chrome del móvil, con sonido y, si quieres, con ratón y teclado. Nueva tarjeta en Herramientas para cambiar la resolución y la densidad del móvil. Mejor accesibilidad, y la consola ya no falla al abrirla vacía."
+  "publishedAt": "2026-12-28T00:21:59.914Z",
+  "notes": "scrcpy ya no se descarga aparte: lo pone ADBServes en su pestaña Dependencias, una sola copia para todas las apps. La que Mirror había descargado se borra, y en Ajustes ya no hace falta elegir su carpeta. Barra superior nueva, de lado a lado como siempre. Los iconos junto a textos largos quedan bien centrados, y se quita de Ajustes el enlace a GitHub, que no funcionaba.",
+  "needs": {
+    "scrcpy": ">=5.0.1"
+  }
 }
