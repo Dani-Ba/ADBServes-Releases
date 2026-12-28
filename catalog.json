@@ -344,6 +344,34 @@
           ]
         }
       }
+    },
+    {
+      "id": "git",
+      "name": "Git",
+      "description": "Guarda el historial de los proyectos de programación.",
+      "system": {
+        "exe": "git.exe",
+        "uninstallKey": "Git_is1",
+        "folders": [
+          "%ProgramFiles%\\Git\\cmd",
+          "%LOCALAPPDATA%\\Programs\\Git\\cmd"
+        ],
+        "how": "Se descargan 72 MB de su página oficial y se instala con las opciones normales. Puede que Windows te pida permiso.",
+        "page": "https://git-scm.com/downloads/win",
+        "installer": {
+          "version": "2.56.1",
+          "url": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.2/Git-2.56.1.2-64-bit.exe",
+          "size": 75244576,
+          "sha256": "4666c08263a3d9e2b2631cc27a4b4b4fac67ce9815470b8fe10219dc09bd8b1f",
+          "args": [
+            "/VERYSILENT",
+            "/SUPPRESSMSGBOXES",
+            "/NORESTART",
+            "/NOCANCEL",
+            "/SP-"
+          ]
+        }
+      }
     }
   ]
 }
