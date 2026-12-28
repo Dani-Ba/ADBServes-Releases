@@ -1,10 +1,13 @@
 {
   "id": "branches",
-  "version": "0.2.1",
-  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/branches-v0.2.1/branches-0.2.1-win-x64.zip",
-  "size": 164413630,
-  "sha256": "15cc1a6023a0b0629473bc14fbeaab3be35f3e9977cd756f436a772fad05885b",
+  "version": "0.2.2",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/branches-v0.2.2/branches-0.2.2-win-x64.zip",
+  "size": 164421359,
+  "sha256": "2a3787ea9802a57844700ad1d7659f5fe4fe9bca20e42add0327be99e5561472",
   "exe": "Dani-Ba Branches.exe",
-  "publishedAt": "2026-12-22T10:16:45.323Z",
-  "notes": "Mientras la terminal arranca ahora se lee «Abriendo la terminal…». El aviso de que no está abierta, con Reintentar, solo sale si de verdad ha fallado."
+  "publishedAt": "2026-12-28T01:32:30.619Z",
+  "notes": "Git lo pone ahora ADBServes en su pestaña Dependencias, y el gráfico y la terminal usan el mismo. Si falta, la app lo dice y basta con pulsar Reintentar cuando esté instalado. Barra superior nueva, de lado a lado como siempre. Arreglado un fallo que a veces tumbaba la app al cerrarla con terminales abiertas.",
+  "needs": {
+    "git": ">=2.24"
+  }
 }
