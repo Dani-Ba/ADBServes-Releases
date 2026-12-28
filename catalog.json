@@ -205,6 +205,145 @@
           ]
         }
       ]
+    },
+    {
+      "id": "whisper",
+      "name": "Whisper",
+      "description": "Pasa a texto lo que se dice al micrófono, sin salir del PC.",
+      "versions": [
+        {
+          "version": "1.9.2",
+          "url": "https://github.com/ggml-org/whisper.cpp/releases/download/v1.9.2/whisper-bin-x64.zip",
+          "size": 8194445,
+          "sha256": "49dcc16de826f20bd53d44f947a1ae49dfa81f86cad67a64d80820cb192d674a",
+          "needs": {
+            "visual-cpp": ">=14.51"
+          },
+          "files": [
+            "whisper-cli.exe",
+            "whisper.dll",
+            "ggml.dll",
+            "ggml-base.dll",
+            "ggml-cpu-x64.dll"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "whisper-small",
+      "name": "Modelo de Whisper equilibrado",
+      "description": "Lo que Whisper sabe de cada idioma. Entiende mejor que el rápido.",
+      "versions": [
+        {
+          "version": "2024.10.29",
+          "url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/5359861c739e955e79d9a303bcbc70fb988958b1/ggml-small-q5_1.bin",
+          "size": 190085487,
+          "sha256": "ae85e4a935d7a567bd102fe55afc16bb595bdb618e11b2fc7591bc08120411bb",
+          "needs": {
+            "whisper": ">=1.9"
+          },
+          "files": [
+            "ggml-small-q5_1.bin"
+          ],
+          "already": [
+            "%APPDATA%\\Petra\\stt\\models\\ggml-small-q5_1.bin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "piper",
+      "name": "Piper",
+      "description": "Lee textos en voz alta con voces naturales, sin salir del PC.",
+      "versions": [
+        {
+          "version": "2023.11.14",
+          "url": "https://github.com/rhasspy/piper/releases/download/2023.11.14-2/piper_windows_amd64.zip",
+          "size": 22477236,
+          "sha256": "f3c58906402b24f3a96d92145f58acba6d86c9b5db896d207f78dc80811efcea",
+          "needs": {
+            "visual-cpp": ">=14.51"
+          },
+          "files": [
+            "piper.exe",
+            "espeak-ng.dll",
+            "onnxruntime.dll",
+            "piper_phonemize.dll",
+            "espeak-ng-data/phontab"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "whisper-base",
+      "name": "Modelo de Whisper rápido",
+      "description": "Lo que Whisper sabe de cada idioma. El más ligero de los tres.",
+      "versions": [
+        {
+          "version": "2024.10.29",
+          "url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/5359861c739e955e79d9a303bcbc70fb988958b1/ggml-base.bin",
+          "size": 147951465,
+          "sha256": "60ed5bc3dd14eea856493d334349b405782ddcaf0028d4b5df4088345fba2efe",
+          "needs": {
+            "whisper": ">=1.9"
+          },
+          "files": [
+            "ggml-base.bin"
+          ],
+          "already": [
+            "%APPDATA%\\Petra\\stt\\models\\ggml-base.bin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "whisper-turbo",
+      "name": "Modelo de Whisper preciso",
+      "description": "Lo que Whisper sabe de cada idioma. El que mejor entiende y el que más ocupa.",
+      "versions": [
+        {
+          "version": "2024.10.29",
+          "url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/5359861c739e955e79d9a303bcbc70fb988958b1/ggml-large-v3-turbo-q5_0.bin",
+          "size": 574041195,
+          "sha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+          "needs": {
+            "whisper": ">=1.9"
+          },
+          "files": [
+            "ggml-large-v3-turbo-q5_0.bin"
+          ],
+          "already": [
+            "%APPDATA%\\Petra\\stt\\models\\ggml-large-v3-turbo-q5_0.bin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "visual-cpp",
+      "name": "Microsoft Visual C++",
+      "description": "Piezas de Windows que usan muchos programas. Sin ellas, Whisper y Piper no arrancan.",
+      "system": {
+        "registry": {
+          "key": "HKLM\\SOFTWARE\\Microsoft\\VisualStudio\\14.0\\VC\\Runtimes\\x64",
+          "value": "Version"
+        },
+        "folders": [
+          "%SystemRoot%\\System32"
+        ],
+        "how": "Se descargan 18 MB de Microsoft y se instala solo. Windows te pedirá permiso.",
+        "page": "https://learn.microsoft.com/es-es/cpp/windows/latest-supported-vc-redist",
+        "installer": {
+          "version": "14.52",
+          "url": "https://download.visualstudio.microsoft.com/download/pr/c5d455ba-0384-409f-a5c4-c8faba4b0205/7ACA0477C32519E54D888102ECF02495C8C05F83D61858A73BF75958DDC29835/VC_redist.x64.exe",
+          "size": 18863152,
+          "sha256": "7aca0477c32519e54d888102ecf02495c8c05f83d61858a73bf75958ddc29835",
+          "args": [
+            "/install",
+            "/quiet",
+            "/norestart"
+          ]
+        }
+      }
     }
   ]
 }
