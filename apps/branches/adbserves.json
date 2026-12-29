@@ -1,12 +1,12 @@
 {
   "id": "branches",
-  "version": "0.2.3",
-  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/branches-v0.2.3/branches-0.2.3-win-x64.zip",
-  "size": 164421401,
-  "sha256": "76097bd4fe3e90b1dddbf52c1b5609ad8f50711310aa23b9f7d33605eb79f954",
+  "version": "0.2.4",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/branches-v0.2.4/branches-0.2.4-win-x64.zip",
+  "size": 162948780,
+  "sha256": "2d1bcaab6d482b43653655eae33f74a4aaf2e6b23dd1b86a4b44feb05c050496",
   "exe": "Dani-Ba Branches.exe",
-  "publishedAt": "2026-12-29T14:40:02.684Z",
-  "notes": "Ninguna página de la app puede abrir ventanas por su cuenta. Es un ajuste interno: todo lo demás funciona igual que en la 0.2.2.",
+  "publishedAt": "2026-12-29T20:36:50.547Z",
+  "notes": "Ya no se pierde nada al cerrar la app o apagar el PC: ni el mensaje de commit a medias, ni el alto de la terminal, ni lo último que cambies en Ajustes. Los botones que no se pueden usar se ven apagados y dicen por qué, los que tienen atajo enseñan la tecla, y todo se maneja mejor con el teclado y con contraste alto.",
   "needs": {
     "git": ">=2.24"
   }
