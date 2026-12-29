@@ -1,12 +1,12 @@
 {
   "id": "petra",
-  "version": "0.1.2",
-  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/petra-v0.1.2/petra-0.1.2-win-x64.zip",
-  "size": 162252076,
-  "sha256": "b3554fee06f46651c1dbdf100de613d0a14f86ba21ae4a4cdfad5a403943660a",
+  "version": "0.1.3",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/petra-v0.1.3/petra-0.1.3-win-x64.zip",
+  "size": 162252462,
+  "sha256": "ef8da23be777fe0f5eafbce6960aea8896c4d5e477140c897264ea710cd29679",
   "exe": "Petra.exe",
-  "publishedAt": "2026-12-29T14:26:30.043Z",
-  "notes": "Lo último que le pides a Petra queda en el historial aunque apagues el PC justo después. Además, cumple la norma nueva de ventanas de ADBServes.",
+  "publishedAt": "2026-12-29T20:16:45.205Z",
+  "notes": "Petra guarda mejor lo que haces: lo que dejes a medio escribir en Ajustes o en las frases de Voces ya no se pierde al cerrarla, y lo último que cambias sigue ahí aunque apagues el PC justo después. Además, si desactivas «Cerrar el panel deja a Petra en la bandeja», cerrar el panel ahora sí sale de Petra.",
   "optional": {
     "whisper": {
       "version": ">=1.9.2",
