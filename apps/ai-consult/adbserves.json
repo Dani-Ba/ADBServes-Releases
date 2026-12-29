@@ -1,10 +1,10 @@
 {
   "id": "ai-consult",
-  "version": "0.1.5",
-  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/ai-consult-v0.1.5/ai-consult-0.1.5-win-x64.zip",
-  "size": 160101450,
-  "sha256": "e3234f868330f04c11071515cc43441e37cb8be93d837912c9a69b3db2e14862",
+  "version": "0.1.6",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/ai-consult-v0.1.6/ai-consult-0.1.6-win-x64.zip",
+  "size": 160102490,
+  "sha256": "548e61772a897f574ec15087e79ba9293ab3624958488451e06239836ebb0220",
   "exe": "Dani-Ba AI Consult.exe",
-  "publishedAt": "2026-12-23T09:44:09.780Z",
-  "notes": "Una sesión con algo en marcha sale como activa aunque Claude esté esperando tu respuesta: con una tarea en segundo plano (de Bash o de PowerShell) o un Workflow, su punto se llena, sube entre las primeras de la lista y dice cuántas tareas corren («esperando · VS Code · 1 tarea en marcha»). La barra superior pasa a la versión 2.2.2 del estándar, con la misma forma de siempre: sin el foco se apaga también la parte de la app, y con la ventana estrecha nada se mete debajo de los botones de ventana."
+  "publishedAt": "2026-12-29T14:50:16.889Z",
+  "notes": "Al apagar o reiniciar Windows, o al cerrar la sesión, la app guarda al momento lo que tenía pendiente de las conversaciones que sigue, así que al volver a abrirla no tiene que repasarlas otra vez. Ninguna página de la app abre ventanas propias: los enlaces salen en tu navegador. La barra superior pasa a la versión 2.2.4 del estándar: con la ventana estrecha y el zoom por encima del 200 %, el botón del uso, que ya no cabe entero, se esconde en vez de quedarse a medias, y el uso sigue en el icono de la bandeja."
 }
