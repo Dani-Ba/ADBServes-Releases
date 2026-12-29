@@ -1,12 +1,12 @@
 {
   "id": "branches",
-  "version": "0.2.2",
-  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/branches-v0.2.2/branches-0.2.2-win-x64.zip",
-  "size": 164421359,
-  "sha256": "2a3787ea9802a57844700ad1d7659f5fe4fe9bca20e42add0327be99e5561472",
+  "version": "0.2.3",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/branches-v0.2.3/branches-0.2.3-win-x64.zip",
+  "size": 164421401,
+  "sha256": "76097bd4fe3e90b1dddbf52c1b5609ad8f50711310aa23b9f7d33605eb79f954",
   "exe": "Dani-Ba Branches.exe",
-  "publishedAt": "2026-12-28T01:32:30.619Z",
-  "notes": "Git lo pone ahora ADBServes en su pestaña Dependencias, y el gráfico y la terminal usan el mismo. Si falta, la app lo dice y basta con pulsar Reintentar cuando esté instalado. Barra superior nueva, de lado a lado como siempre. Arreglado un fallo que a veces tumbaba la app al cerrarla con terminales abiertas.",
+  "publishedAt": "2026-12-29T14:40:02.684Z",
+  "notes": "Ninguna página de la app puede abrir ventanas por su cuenta. Es un ajuste interno: todo lo demás funciona igual que en la 0.2.2.",
   "needs": {
     "git": ">=2.24"
   }
