@@ -1,12 +1,12 @@
 {
   "id": "petra",
-  "version": "0.1.1",
-  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/petra-v0.1.1/petra-0.1.1-win-x64.zip",
-  "size": 162251597,
-  "sha256": "04e27310d70b5b310e3ae31afc5aa2ddfa088eba657c915c2a7353d7d794799f",
+  "version": "0.1.2",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/petra-v0.1.2/petra-0.1.2-win-x64.zip",
+  "size": 162252076,
+  "sha256": "b3554fee06f46651c1dbdf100de613d0a14f86ba21ae4a4cdfad5a403943660a",
   "exe": "Petra.exe",
-  "publishedAt": "2026-12-28T00:25:00.090Z",
-  "notes": "Barra superior nueva, y todo cabe con la ventana pequeña y el texto al 200 %. Vuelven a poder descargarse las voces Carl, MLS 10246 y MLS 9972, que daban error.",
+  "publishedAt": "2026-12-29T14:26:30.043Z",
+  "notes": "Lo último que le pides a Petra queda en el historial aunque apagues el PC justo después. Además, cumple la norma nueva de ventanas de ADBServes.",
   "optional": {
     "whisper": {
       "version": ">=1.9.2",
