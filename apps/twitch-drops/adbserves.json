@@ -1,10 +1,10 @@
 {
   "id": "twitch-drops",
-  "version": "0.3.1",
-  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/twitch-drops-v0.3.1/twitch-drops-0.3.1-win-x64.zip",
-  "size": 112359194,
-  "sha256": "e672ab8d7f09813aee662c35f6d28cc0fe223d69ca1c12146faa8da13d436361",
+  "version": "0.3.2",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/twitch-drops-v0.3.2/twitch-drops-0.3.2-win-x64.zip",
+  "size": 112358982,
+  "sha256": "113e9f05acac7eea8853d4ba34858c3cd6d4c8cee1f4825b2947cd0187c2bd8d",
   "exe": "Twitch Drops Manager.exe",
-  "publishedAt": "2026-12-29T12:32:36.098Z",
-  "notes": "- Los enlaces ya no abren ventanas sueltas con el marco de Windows. En el stream, el inicio de sesión y «Reclamar drops», un enlace de Twitch se abre en una ventana de la app, con su barra y tu sesión iniciada; los demás, en tu navegador.\n- Las páginas de Twitch no pueden sacar avisos de Windows.\n- Barra superior al día con el estándar de ADBServes. Con Ajustes abierto, la barra ya no se oscurece y sus botones siguen a mano."
+  "publishedAt": "2026-12-29T13:15:27.719Z",
+  "notes": "- «Ordenar → Más cortos» ordena bien la cola. Sumaba el tiempo de todas las recompensas de un conjunto, pero en Twitch avanzan a la vez: ahora cuenta lo que le falta a la más larga."
 }
