@@ -1,10 +1,10 @@
 {
   "id": "ai-consult",
-  "version": "0.1.6",
-  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/ai-consult-v0.1.6/ai-consult-0.1.6-win-x64.zip",
-  "size": 160102490,
-  "sha256": "548e61772a897f574ec15087e79ba9293ab3624958488451e06239836ebb0220",
+  "version": "0.1.7",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/ai-consult-v0.1.7/ai-consult-0.1.7-win-x64.zip",
+  "size": 160103058,
+  "sha256": "b6c940ec7cf927d1cc1f3c5f6abc5a2ce4654c03345abbb41d09c30f6db49dd9",
   "exe": "Dani-Ba AI Consult.exe",
-  "publishedAt": "2026-12-29T14:50:16.889Z",
-  "notes": "Al apagar o reiniciar Windows, o al cerrar la sesión, la app guarda al momento lo que tenía pendiente de las conversaciones que sigue, así que al volver a abrirla no tiene que repasarlas otra vez. Ninguna página de la app abre ventanas propias: los enlaces salen en tu navegador. La barra superior pasa a la versión 2.2.4 del estándar: con la ventana estrecha y el zoom por encima del 200 %, el botón del uso, que ya no cabe entero, se esconde en vez de quedarse a medias, y el uso sigue en el icono de la bandeja."
+  "publishedAt": "2026-12-29T19:54:27.691Z",
+  "notes": "Con la interfaz ampliada (Ctrl +) hasta el 200 %, ya se leen bien los procesos, los agentes y las tareas: antes, los nombres se quedaban sin sitio y salían letra a letra. La lista de sesiones se estrecha para dejar hueco, y la tabla de procesos se desplaza a lo ancho. Además, «Quitar las animaciones» ya no se pierde si apagas Windows justo después de cambiarlo, y al salir se guarda también lo que estuviera a medias."
 }
