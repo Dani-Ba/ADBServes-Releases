@@ -1,10 +1,10 @@
 {
   "id": "yokai-dex",
-  "version": "0.2.0",
-  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/yokai-dex-v0.2.0/yokai-dex-0.2.0-win-x64.zip",
-  "size": 211878545,
-  "sha256": "2694a9963db29c0ffef78bbab1ad2a3d79dbc691e7f011ea12a5ff93a994d268",
+  "version": "0.2.1",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/yokai-dex-v0.2.1/yokai-dex-0.2.1-win-x64.zip",
+  "size": 211878564,
+  "sha256": "1ead669ecc70fb48287bdd54c5689cb5d3c7036afa1ba593ba922233047e0478",
   "exe": "Yo-kai Dex.exe",
-  "publishedAt": "2026-12-28T02:00:05.465Z",
-  "notes": "Muchos objetos y Yo-kai enseñaban la imagen de otro: ya sale la suya. Hay filtros nuevos (debilidad, resistencia, habilidad, juegos en los que sale y quién suelta cada objeto) y un botón para quitarlos todos de golpe. La app está rehecha por dentro; tu Medallium se conserva."
+  "publishedAt": "2026-12-29T14:34:03.697Z",
+  "notes": "Cambio interno: ninguna página de la app puede abrir ventanas sueltas, y los enlaces de fuera van siempre a tu navegador. No cambia nada de lo que usas y tu Medallium se conserva."
 }
