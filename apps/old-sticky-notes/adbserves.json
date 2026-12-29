@@ -1,10 +1,10 @@
 {
   "id": "old-sticky-notes",
-  "version": "1.2.0",
-  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/old-sticky-notes-v1.2.0/old-sticky-notes-1.2.0-win-x64.zip",
-  "size": 165955257,
-  "sha256": "480047a73c77b495d3d846f5085788a0f486257a36a967c9d319aeece3efc0bb",
+  "version": "1.2.1",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/old-sticky-notes-v1.2.1/old-sticky-notes-1.2.1-win-x64.zip",
+  "size": 165966923,
+  "sha256": "47d71e1e98db8245a28230efa2a5a8ea8fc03fbd4939b47eb94529137f9c0e29",
   "exe": "Old Sticky Notes.exe",
-  "publishedAt": "2026-12-06T21:54:51.254Z",
-  "notes": "Clic derecho sobre el texto: cortar, copiar, pegar, pegar sin formato, seleccionar todo y sugerencias del corrector. Botones de pegar y pegar sin formato en la barra de formato, y copiar y cortar al seleccionar texto. Las notas en ventana tienen una cabecera nueva: el título ya no se parte en ventanas estrechas. Maximizar funciona con barras de menús como Glassline. Mejoras de accesibilidad: teclado, lector de pantalla y zoom con Ctrl + y Ctrl −."
+  "publishedAt": "2026-12-29T14:53:27.622Z",
+  "notes": "Al apagar Windows o cerrar la sesión se guarda lo último que hayas cambiado; antes se podía perder lo escrito justo antes. Barra superior nueva (2.2.4): con la ventana estrecha caben todos los botones importantes, el nombre de la pizarra se lee mejor en el tema claro y los menús nunca quedan debajo de la barra. Los diálogos de las notas en ventana aprovechan todo el alto."
 }
