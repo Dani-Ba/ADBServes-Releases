@@ -1,10 +1,10 @@
 {
   "id": "pixipet",
-  "version": "0.1.1",
-  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/pixipet-v0.1.1/pixipet-0.1.1-win-x64.zip",
-  "size": 165062583,
-  "sha256": "b55bf03596cc9b3b32466455a4f697e850cf25785e51be7238770a8e9dfe6801",
+  "version": "0.1.2",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/pixipet-v0.1.2/pixipet-0.1.2-win-x64.zip",
+  "size": 165063192,
+  "sha256": "687e07d58e5de3df59ca56e5cd6ed237e35d0cddf8463a414eb5e0c981559359",
   "exe": "PixiPet.exe",
-  "publishedAt": "2026-12-29T14:44:12.893Z",
-  "notes": "La barra de arriba de la ventana pasa a la nueva de ADBServes: con la ventana estrecha o con mucho zoom se acorta el nombre y los botones siempre se ven enteros."
+  "publishedAt": "2026-12-29T19:45:05.274Z",
+  "notes": "Si apagas Windows con PixiPet abierto, ya no se pierde dónde dejaste la mascota ni el último ajuste que cambiaste."
 }
