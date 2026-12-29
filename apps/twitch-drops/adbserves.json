@@ -1,10 +1,10 @@
 {
   "id": "twitch-drops",
-  "version": "0.3.0",
-  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/twitch-drops-v0.3.0/twitch-drops-0.3.0-win-x64.zip",
-  "size": 112345946,
-  "sha256": "ec9bba28003e8bad5bb52d3d5cdd8dc9c09778cd2fdb78b00c57e2826ebc88d1",
+  "version": "0.3.1",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/twitch-drops-v0.3.1/twitch-drops-0.3.1-win-x64.zip",
+  "size": 112359194,
+  "sha256": "e672ab8d7f09813aee662c35f6d28cc0fe223d69ca1c12146faa8da13d436361",
   "exe": "Twitch Drops Manager.exe",
-  "publishedAt": "2026-12-06T21:19:44.068Z",
-  "notes": "- Interfaz renovada: controles más claros y el título del stream ya no aprieta los interruptores.\n- Nuevo menú de cuenta en la barra superior, con «Cerrar sesión» dentro.\n- Las campañas que aún no han empezado salen en «Próximas campañas» con su fecha de inicio, y no se pueden añadir a la cola.\n- Ajustes: «Quitar las animaciones» y la lista de atajos de teclado.\n- Mejor uso con teclado y lector de pantalla.\n- Iconos de la barra superior igualados.\n- Quitado el menú «Apariencia»."
+  "publishedAt": "2026-12-29T12:32:36.098Z",
+  "notes": "- Los enlaces ya no abren ventanas sueltas con el marco de Windows. En el stream, el inicio de sesión y «Reclamar drops», un enlace de Twitch se abre en una ventana de la app, con su barra y tu sesión iniciada; los demás, en tu navegador.\n- Las páginas de Twitch no pueden sacar avisos de Windows.\n- Barra superior al día con el estándar de ADBServes. Con Ajustes abierto, la barra ya no se oscurece y sus botones siguen a mano."
 }
