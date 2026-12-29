@@ -1,10 +1,10 @@
 {
   "id": "lectivum",
-  "version": "0.1.1",
-  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/lectivum-v0.1.1/lectivum-0.1.1-win-x64.zip",
-  "size": 242899949,
-  "sha256": "44bd90817248e9285c0fc19db48c13c8013ae5618d58a78a112ca8e5026d79a5",
+  "version": "0.1.2",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/lectivum-v0.1.2/lectivum-0.1.2-win-x64.zip",
+  "size": 242902854,
+  "sha256": "46b7c524bd9df858a5c2750288742c6e944d0937b2eafb65967c27afb0fd3f5b",
   "exe": "Lectivum.exe",
-  "publishedAt": "2026-12-23T09:10:50.115Z",
-  "notes": "Más sitio para leer, y varios arreglos.\n\n- Solo lectura: un botón nuevo en la barra superior (Ctrl+L) quita los dos paneles mientras lees, y el libro ocupa toda la ventana. Los paneles vuelven al apagarlo o al ir a la biblioteca.\n- La ventana se abre con el tamaño y en el sitio en que la dejaste, y maximizada si lo estaba.\n- «Todos los libros» y las carpetas funcionan también con un libro abierto: lo cierran y te llevan a la biblioteca.\n- Al cambiar de libro, la lista de la biblioteca ya no salta un momento a «Todos los libros».\n- Los diálogos, como la ficha del libro, ya no quedan cortados por la barra superior.\n- Barra superior renovada."
+  "publishedAt": "2026-12-29T20:10:47.387Z",
+  "notes": "Lo último que haces ya no se pierde si se apaga Windows con la app abierta.\n\n- Al apagar o cerrar la sesión se guardan la nota que estabas escribiendo y la página por la que ibas, aunque estuvieras pasando páginas sin parar.\n- Escribiendo una nota larga sin pausas, también se va guardando cada 2 segundos.\n- Con una biblioteca grande, la app va más suelta mientras lee todos los libros.\n- Barra superior al día."
 }
