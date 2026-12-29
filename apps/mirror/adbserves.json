@@ -1,12 +1,12 @@
 {
   "id": "mirror",
-  "version": "0.3.3",
-  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/mirror-v0.3.3/mirror-0.3.3-win-x64.zip",
-  "size": 160839164,
-  "sha256": "3cbd42a67591cb1a5fba0ac69091793384cb4c328624bdd111f0faf9e8666b84",
+  "version": "0.3.4",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/mirror-v0.3.4/mirror-0.3.4-win-x64.zip",
+  "size": 160739894,
+  "sha256": "046946cc32cd9af90db483594b43219a5258e823ae4a12fea4729ddd64daaed1",
   "exe": "Dani-Ba Mirror.exe",
-  "publishedAt": "2026-12-29T14:19:13.558Z",
-  "notes": "Cambios por dentro, sin novedades a la vista. Ninguna ventana de Mirror puede abrir otra con el marco de Windows, tampoco las que se añadan más adelante, y la ventana que pregunta al salir está al día.",
+  "publishedAt": "2026-12-29T19:32:13.311Z",
+  "notes": "- Lo que cambias justo antes de salir o de apagar Windows ya no se pierde: ajustes, perfiles, apodos y móviles por wifi.\n- Si cambias dos cosas muy seguidas, queda guardada siempre la última.",
   "needs": {
     "scrcpy": ">=5.0.1"
   }
