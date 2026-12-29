@@ -1,10 +1,10 @@
 {
   "id": "fenestra",
-  "version": "0.1.2",
-  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/fenestra-v0.1.2/fenestra-0.1.2-win-x64.zip",
-  "size": 160319576,
-  "sha256": "c1c50e0f43e1dd118c8b44c695bead10bd03d29158702b909726b17f93e3b6de",
+  "version": "0.1.3",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/fenestra-v0.1.3/fenestra-0.1.3-win-x64.zip",
+  "size": 160396768,
+  "sha256": "92098a5db673022adf00eb1f2201713a6355d7716663a5960c375d82c1829982",
   "exe": "Fenestra.exe",
-  "publishedAt": "2026-12-24T13:10:26.733Z",
-  "notes": "Las extensiones funcionan casi como en Chrome: AdBlock y los demás bloqueadores quitan los anuncios de YouTube, y su contador sale en el menú Extensiones. Y la Chrome Web Store se abre dentro de Fenestra: busca una extensión, instálala y quítala sin salir de la app.\n\n- Menú del clic derecho en las webs: copiar, cortar, pegar, enlaces, imágenes y lo que añadan tus extensiones.\n- Las extensiones ya pueden mostrar notificaciones, usar atajos de teclado, usar las cookies de las webs a las que llegan y subir el volumen de una web.\n- Scripts de usuario con Tampermonkey y Violentmonkey. Van apagados: los activas tú en Ajustes › Extensiones.\n- Al actualizar, un aviso te dice qué pueden hacer ahora las extensiones que ya tenías.\n- Los menús y los diálogos caben y se usan enteros también en ventanas pequeñas o muy ampliadas.\n- «Quitar» y los errores salen en rojo."
+  "publishedAt": "2026-12-29T07:58:26.609Z",
+  "notes": "Las webs ahora también son de cristal: sus botones, buscadores, menús, diálogos y barras llevan el mismo cristal que Fenestra. Viene encendido. Se apaga en Ajustes › Aspecto, con «Webs de cristal», o solo en una web, con clic derecho en su logo y «De cristal».\n\n- Shazam ya reconoce las canciones.\n- Las webs que abre una extensión salen dentro de Fenestra, en un diálogo, y no en tu navegador. Si la extensión la abre sin que hayas pulsado nada, sale un aviso y decides tú.\n- Al cerrar un servicio, la web guarda lo suyo antes de irse.\n- Una web ya no puede cerrarse sola, y se ha corregido un fallo por el que algunas podían cerrar Fenestra entera.\n- Con el menú de una extensión abierto siguen funcionando los atajos.\n- Al pulsar la notificación de una extensión, Fenestra viene al frente si con eso se abre una web o una página suya."
 }
