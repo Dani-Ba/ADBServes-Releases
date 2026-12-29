@@ -1,10 +1,10 @@
 {
   "id": "pixipet",
-  "version": "0.1.2",
-  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/pixipet-v0.1.2/pixipet-0.1.2-win-x64.zip",
-  "size": 165063192,
-  "sha256": "687e07d58e5de3df59ca56e5cd6ed237e35d0cddf8463a414eb5e0c981559359",
+  "version": "0.1.3",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/pixipet-v0.1.3/pixipet-0.1.3-win-x64.zip",
+  "size": 165062653,
+  "sha256": "f9e634f4ca125c786d2661c1e205d14ec42471f3e9d3967d4f31ce698ff02634",
   "exe": "PixiPet.exe",
-  "publishedAt": "2026-12-29T19:45:05.274Z",
-  "notes": "Si apagas Windows con PixiPet abierto, ya no se pierde dónde dejaste la mascota ni el último ajuste que cambiaste."
+  "publishedAt": "2026-12-29T21:33:58.961Z",
+  "notes": "- Si mueves una barra deslizante con el teclado y cierras PixiPet justo después, el último cambio ya no se pierde.\n- Cualquier ajuste que esté a medio guardar al salir se guarda antes de cerrar."
 }
