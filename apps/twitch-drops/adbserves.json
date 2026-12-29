@@ -1,10 +1,10 @@
 {
   "id": "twitch-drops",
-  "version": "0.3.2",
-  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/twitch-drops-v0.3.2/twitch-drops-0.3.2-win-x64.zip",
-  "size": 112358982,
-  "sha256": "113e9f05acac7eea8853d4ba34858c3cd6d4c8cee1f4825b2947cd0187c2bd8d",
+  "version": "0.3.3",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/twitch-drops-v0.3.3/twitch-drops-0.3.3-win-x64.zip",
+  "size": 112359997,
+  "sha256": "46ddcba64c87de3326fc5322ae53c47f4838ae1b276e6b38e4c1c2343c6a3bce",
   "exe": "Twitch Drops Manager.exe",
-  "publishedAt": "2026-12-29T13:15:27.719Z",
-  "notes": "- «Ordenar → Más cortos» ordena bien la cola. Sumaba el tiempo de todas las recompensas de un conjunto, pero en Twitch avanzan a la vez: ahora cuenta lo que le falta a la más larga."
+  "publishedAt": "2026-12-29T20:01:30.855Z",
+  "notes": "- «Cerrar sesión» sale también de tu cuenta de Twitch dentro de la app. Antes seguía iniciada, y al volver a entrar no te la pedía.\n- Si apagas Windows con la app abierta, no se pierde nada de lo último que has hecho.\n- Al cerrar la app se cierra también la ventana «Reclamar drops». Antes, con ella abierta, la app seguía en marcha."
 }
