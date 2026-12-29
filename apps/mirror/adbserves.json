@@ -1,12 +1,12 @@
 {
   "id": "mirror",
-  "version": "0.3.1",
-  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/mirror-v0.3.1/mirror-0.3.1-win-x64.zip",
-  "size": 160832407,
-  "sha256": "33e44cdeb37861de75cebc549b9de60533d0f99d5b4df389a4265c911108b327",
+  "version": "0.3.2",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/mirror-v0.3.2/mirror-0.3.2-win-x64.zip",
+  "size": 160838769,
+  "sha256": "58783068dca4ab3ee39121b43224b9d15624c70d8cd0e8a277fa244490e2393a",
   "exe": "Dani-Ba Mirror.exe",
-  "publishedAt": "2026-12-28T00:21:59.914Z",
-  "notes": "scrcpy ya no se descarga aparte: lo pone ADBServes en su pestaña Dependencias, una sola copia para todas las apps. La que Mirror había descargado se borra, y en Ajustes ya no hace falta elegir su carpeta. Barra superior nueva, de lado a lado como siempre. Los iconos junto a textos largos quedan bien centrados, y se quita de Ajustes el enlace a GitHub, que no funcionaba.",
+  "publishedAt": "2026-12-29T12:29:34.912Z",
+  "notes": "Al salir con sesiones abiertas, la pregunta sale en una ventana pequeña con el diseño de Mirror en vez del cuadro de Windows, y sin traer la app al frente. Si se pulsa Salir o Detener otra vez mientras tanto, la grabación en marcha ya no se queda a medias. Detener, en ADBServes, ya no pregunta: cierra las sesiones, termina de escribir las grabaciones y sale.",
   "needs": {
     "scrcpy": ">=5.0.1"
   }
