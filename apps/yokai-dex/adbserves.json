@@ -1,10 +1,10 @@
 {
   "id": "yokai-dex",
-  "version": "0.2.1",
-  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/yokai-dex-v0.2.1/yokai-dex-0.2.1-win-x64.zip",
-  "size": 211878564,
-  "sha256": "1ead669ecc70fb48287bdd54c5689cb5d3c7036afa1ba593ba922233047e0478",
+  "version": "0.2.2",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/yokai-dex-v0.2.2/yokai-dex-0.2.2-win-x64.zip",
+  "size": 211882584,
+  "sha256": "eae420d35ecb6ece559baf56169a6c6584dacbe226e71c46b8752f12ee8c8285",
   "exe": "Yo-kai Dex.exe",
-  "publishedAt": "2026-12-29T14:34:03.697Z",
-  "notes": "Cambio interno: ninguna página de la app puede abrir ventanas sueltas, y los enlaces de fuera van siempre a tu navegador. No cambia nada de lo que usas y tu Medallium se conserva."
+  "publishedAt": "2026-12-29T19:39:02.398Z",
+  "notes": "Tus marcas del Medallium y tus ajustes ya no se pierden si apagas Windows con la app abierta. Con el teclado, la tarjeta elegida ya no se sale de la pantalla en Mi Medallium, y el botón de Ajustes enseña su tecla."
 }
