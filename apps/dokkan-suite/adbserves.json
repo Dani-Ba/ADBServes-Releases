@@ -1,12 +1,12 @@
 {
   "id": "dokkan-suite",
-  "version": "0.3.1",
-  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/dokkan-suite-v0.3.1/dokkan-suite-0.3.1-win-x64.zip",
-  "size": 269462549,
-  "sha256": "2d2bc781165ff147cfd63c836dc082adec5068fd5c4102e91c815799718c2653",
+  "version": "0.3.2",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/dokkan-suite-v0.3.2/dokkan-suite-0.3.2-win-x64.zip",
+  "size": 269462773,
+  "sha256": "c2802fe3996d2fe92b32cd4c7d9d57e40d34438d5f3a5fcd416ffc976875e89a",
   "exe": "Dokkan Suite.exe",
-  "publishedAt": "2026-12-29T14:43:34.650Z",
-  "notes": "Versión pequeña: al usar la app no vas a notar ningún cambio.\n\n- Ninguna página de la app puede abrir ya una ventana suelta, sin la barra ni el zoom de la app. Antes solo lo impedía la ventana principal.\n\nTodo lo demás sigue como en la 0.3.0. La Partida asistida sigue en entrenamiento.",
+  "publishedAt": "2026-12-29T19:33:51.417Z",
+  "notes": "Lo que acabas de tocar ya no se pierde si cierras la app o se apaga Windows justo después.\n\n- La caja se guarda en el momento de cada cambio. Antes esperaba medio segundo, y si cerrabas o se apagaba el equipo en ese rato se perdía lo último que habías marcado.\n- Al apagar Windows con la app abierta se conservan también los equipos, la ruleta y los filtros que acabaras de cambiar.\n\nLa Partida asistida sigue en entrenamiento.",
   "needs": {
     "scrcpy": "5.0.1"
   }
