@@ -1,10 +1,10 @@
 {
   "id": "fenestra",
-  "version": "0.1.3",
-  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/fenestra-v0.1.3/fenestra-0.1.3-win-x64.zip",
-  "size": 160396768,
-  "sha256": "92098a5db673022adf00eb1f2201713a6355d7716663a5960c375d82c1829982",
+  "version": "0.1.4",
+  "url": "https://github.com/Dani-Ba/ADBServes-Releases/releases/download/fenestra-v0.1.4/fenestra-0.1.4-win-x64.zip",
+  "size": 160466907,
+  "sha256": "dcc5fab010330f17016536caf09a7da871f8130f8405f3307e709b509e176dda",
   "exe": "Fenestra.exe",
-  "publishedAt": "2026-12-29T07:58:26.609Z",
-  "notes": "Las webs ahora también son de cristal: sus botones, buscadores, menús, diálogos y barras llevan el mismo cristal que Fenestra. Viene encendido. Se apaga en Ajustes › Aspecto, con «Webs de cristal», o solo en una web, con clic derecho en su logo y «De cristal».\n\n- Shazam ya reconoce las canciones.\n- Las webs que abre una extensión salen dentro de Fenestra, en un diálogo, y no en tu navegador. Si la extensión la abre sin que hayas pulsado nada, sale un aviso y decides tú.\n- Al cerrar un servicio, la web guarda lo suyo antes de irse.\n- Una web ya no puede cerrarse sola, y se ha corregido un fallo por el que algunas podían cerrar Fenestra entera.\n- Con el menú de una extensión abierto siguen funcionando los atajos.\n- Al pulsar la notificación de una extensión, Fenestra viene al frente si con eso se abre una web o una página suya."
+  "publishedAt": "2026-12-30T03:59:32.539Z",
+  "notes": "Lo que avisan y preguntan las webs ahora lo dibuja Fenestra, con su diseño y diciendo siempre qué web habla. Se acabaron los cuadros de Windows.\n\n- Las ventanas que abren las webs, como las de iniciar sesión, llevan la barra de Fenestra, con la dirección de la web a la vista.\n- Si una web que no estás viendo te pregunta algo, su logo lleva un «!» hasta que contestas.\n- Una web que pregunta sin parar se puede recargar o cerrar, y también callar.\n- Al cerrar Fenestra o apagar Windows no se pierde nada: ni los ajustes, ni los servicios, ni lo que guardan las extensiones, ni las sesiones que acabas de iniciar.\n- Un servicio nuevo se añade al momento, y su logo llega después.\n- Una macro espera si la web pregunta algo, y ya no puede dar dos veces el mismo clic o la misma tecla."
 }
